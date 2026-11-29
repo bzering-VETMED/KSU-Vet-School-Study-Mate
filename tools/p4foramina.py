@@ -81,10 +81,10 @@ page='''<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" c
 .ctl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}.pos{text-align:center;color:#8a6b99;font-weight:700}
 .end{text-align:center;color:#b0306a;font-weight:800;display:none}</style></head><body><div class="wrap">
 <a class="back" href="index.html?v=TS">← Study Photos</a>
-<div class="hero"><h1>🕳️ Foramen ↔ Nerve pairs</h1><p>Tap the card to flip. Say the answer out loud first. 5 practical questions ride on this (Lab 28 foramina 2 + Lab 33 "name and number" 3).</p></div>
+<div class="hero"><h1>🕳️ Foramen ↔ Nerve pairs</h1><p>Tap to flip · swipe ← → for next/previous. Say the answer out loud first. 5 practical questions ride on this (Lab 28 foramina 2 + Lab 33 "name and number" 3).</p></div>
 <div class="tabs"><button id="m0" class="on" onclick="mode(0)">Hole → what passes</button><button id="m1" onclick="mode(1)">Nerve → which hole</button></div>
 <div class="pos" id="pos"></div>
-<div class="card" id="card" onclick="flip()"><div class="k" id="k"></div><div class="f" id="f"></div><div class="b" id="b"></div><div class="n" id="n"></div><div class="pics" id="pics"></div><div class="tap">💗 TAP TO FLIP</div></div>
+<div class="card" id="card" onclick="if(!sw)flip();sw=false"><div class="k" id="k"></div><div class="f" id="f"></div><div class="b" id="b"></div><div class="n" id="n"></div><div class="pics" id="pics"></div><div class="tap">💗 TAP TO FLIP</div></div>
 <div class="end" id="end">🎉 Last card · tap 🎲 Shuffle to go again</div>
 <div class="ctl"><button onclick="go(-1)">◀ Prev</button><button onclick="flip()">Reveal</button><button onclick="go(1)">Next ▶</button><button onclick="shuf()">🎲 Shuffle</button><button onclick="reset()">↺ Reset</button></div>
 <script>const D=DATA;let M=0,L=D.holes.slice(),i=0;
@@ -96,6 +96,10 @@ function go(d){i=Math.max(0,Math.min(L.length-1,i+d));show()}
 function shuf(){for(let j=L.length-1;j>0;j--){const r=Math.floor(Math.random()*(j+1));[L[j],L[r]]=[L[r],L[j]]}i=0;show()}
 function reset(){L=(M?D.nerves:D.holes).slice();i=0;show()}
 function mode(m){M=m;document.getElementById('m0').className=m?'':'on';document.getElementById('m1').className=m?'on':'';reset()}
+let sx=null,sy=null,sw=false;const cd=document.getElementById('card');
+cd.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY;sw=false},{passive:true});
+cd.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=null;
+ if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5){sw=true;go(dx<0?1:-1);}},{passive:true});
 document.addEventListener('keydown',e=>{if(e.key=='ArrowRight'||e.key=='PageDown')go(1);else if(e.key=='ArrowLeft'||e.key=='PageUp')go(-1);else if(e.key==' '||e.key=='Enter'){e.preventDefault();flip()}});show();</script></div></body></html>'''
 page=page.replace('DATA',json.dumps(data)).replace('TS',ts)
 open('/home/claude/repo/p4-study-photos/foramina.html','w').write(page)
