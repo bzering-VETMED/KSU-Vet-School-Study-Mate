@@ -52,7 +52,23 @@ NERVES=[
 ("Infraorbital nerve (V2)","In: maxillary foramen · Out: infraorbital foramen"),
 ("Inferior alveolar nerve (V3)","In: mandibular foramen · through: mandibular canal · Out: mental foramina (as mental nerves)"),
 ]
-data={"holes":[{"f":a,"b":b,"n":c} for a,b,c in HOLES],"nerves":[{"f":a,"b":b,"n":""} for a,b in NERVES]}
+import re as _re
+_s=open('/home/claude/repo/p4-study-photos/lab28.html').read(); MAP={}
+for m in _re.finditer(r'<div class="t" id="(t\d+[a-c]?)".*?<div class="ph">(.*?)</div><div class="src">(.*?)</div>.*?<div class="n">([^<]*)',_s,_re.S):
+  MAP.setdefault(m.group(4).strip(),[]).append(_re.search(r'src="([^"?]+)',m.group(2)).group(1))
+def pics(name,k=2):
+  L=MAP.get(name,[]); real=[x for x in L if '/dg_' not in x]; dg=[x for x in L if '/dg_' in x]
+  return (real[:1]+dg[:1]+real[1:])[:k]
+NH={"CN I · Olfactory":["Cribriform plate"],"CN II · Optic":["Optic canal"],"CN III · Oculomotor":["Orbital fissure"],"CN IV · Trochlear":["Orbital fissure"],
+"CN V · Trigeminal":["Canal for the trigeminal nerve"],"V1 · Ophthalmic nerve":["Orbital fissure"],"V2 · Maxillary nerve":["Round foramen","Alar canal"],"V3 · Mandibular nerve":["Oval foramen"],
+"CN VI · Abducent":["Orbital fissure"],"CN VII · Facial":["Internal acoustic meatus","Stylomastoid foramen"],"CN VIII · Vestibulocochlear":["Internal acoustic meatus"],
+"CN IX · Glossopharyngeal":["Jugular foramen","Tympano-occipital fissure"],"CN X · Vagus":["Jugular foramen","Tympano-occipital fissure"],"CN XI · Accessory":["Jugular foramen","Tympano-occipital fissure"],
+"CN XII · Hypoglossal":["Hypoglossal canal"],"Infraorbital nerve (V2)":["Maxillary foramen","Infraorbital foramen"],"Inferior alveolar nerve (V3)":["Mandibular foramen","Mental foramina"]}
+def npics(n):
+  out=[]
+  for h in NH.get(n,[]): out+=[(h,x) for x in pics(h,1 if len(NH[n])>1 else 2)]
+  return out
+data={"holes":[{"f":a,"b":b,"n":c,"p":[(a,x) for x in pics(a)]} for a,b,c in HOLES],"nerves":[{"f":a,"b":b,"n":"","p":npics(a)} for a,b in NERVES]}
 ts=sys.argv[1] if len(sys.argv)>1 else "0"
 page='''<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Foramina Pairs</title>
 <style>body{margin:0;background:#fff9fd;color:#493451;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}.wrap{max-width:760px;margin:auto;padding:18px}
@@ -61,19 +77,19 @@ page='''<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" c
 .tabs{display:flex;gap:8px;margin:8px 0}.tabs button,.ctl button{font:inherit;font-weight:800;border:0;border-radius:12px;padding:10px 12px;background:#f3eafb;color:#65328c}.tabs button.on{background:#512888;color:#fff}
 .card{background:#fff;border:1px solid #eadff2;border-radius:22px;min-height:230px;padding:22px;display:flex;flex-direction:column;justify-content:center;text-align:center;cursor:pointer;box-shadow:0 6px 18px rgba(81,40,136,.08)}
 .card .k{font-size:13px;font-weight:800;color:#b0306a;letter-spacing:.04em}.card .f{font-size:26px;font-weight:900;color:#512888;margin:8px 0}.card .b{display:none;font-size:20px;font-weight:800;color:#2f2236;margin-top:12px;line-height:1.35}.card .n{display:none;font-size:15px;color:#8a6b99;margin-top:10px}
-.card.open .b,.card.open .n{display:block}.card .tap{color:#d94f7f;font-weight:800;margin-top:14px}.card.open .tap{display:none}
+.card.open .b,.card.open .n,.card.open .pics{display:block}.pics{display:none;margin-top:12px}.pics figure{margin:10px 0}.pics img{width:100%;border-radius:14px}.pics figcaption{font-size:13px;font-weight:800;color:#b0306a;margin-top:4px}.card .tap{color:#d94f7f;font-weight:800;margin-top:14px}.card.open .tap{display:none}
 .ctl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}.pos{text-align:center;color:#8a6b99;font-weight:700}
 .end{text-align:center;color:#b0306a;font-weight:800;display:none}</style></head><body><div class="wrap">
 <a class="back" href="index.html?v=TS">← Study Photos</a>
 <div class="hero"><h1>🕳️ Foramen ↔ Nerve pairs</h1><p>Tap the card to flip. Say the answer out loud first. 5 practical questions ride on this (Lab 28 foramina 2 + Lab 33 "name and number" 3).</p></div>
 <div class="tabs"><button id="m0" class="on" onclick="mode(0)">Hole → what passes</button><button id="m1" onclick="mode(1)">Nerve → which hole</button></div>
 <div class="pos" id="pos"></div>
-<div class="card" id="card" onclick="flip()"><div class="k" id="k"></div><div class="f" id="f"></div><div class="b" id="b"></div><div class="n" id="n"></div><div class="tap">💗 TAP TO FLIP</div></div>
+<div class="card" id="card" onclick="flip()"><div class="k" id="k"></div><div class="f" id="f"></div><div class="b" id="b"></div><div class="n" id="n"></div><div class="pics" id="pics"></div><div class="tap">💗 TAP TO FLIP</div></div>
 <div class="end" id="end">🎉 Last card · tap 🎲 Shuffle to go again</div>
 <div class="ctl"><button onclick="go(-1)">◀ Prev</button><button onclick="flip()">Reveal</button><button onclick="go(1)">Next ▶</button><button onclick="shuf()">🎲 Shuffle</button><button onclick="reset()">↺ Reset</button></div>
 <script>const D=DATA;let M=0,L=D.holes.slice(),i=0;
 function show(){const c=L[i];document.getElementById('card').classList.remove('open');document.getElementById('k').textContent=M?'WHICH HOLE(S)?':'WHAT PASSES THROUGH?';
-document.getElementById('f').textContent=c.f;document.getElementById('b').textContent=c.b;document.getElementById('n').textContent=c.n;
+document.getElementById('f').textContent=c.f;document.getElementById('b').textContent=c.b;document.getElementById('n').textContent=c.n;document.getElementById('pics').innerHTML=c.p.map(x=>'<figure><img loading="lazy" src="'+x[1]+'?v=TS" alt=""><figcaption>📍 '+x[0]+'</figcaption></figure>').join('');
 document.getElementById('pos').textContent=(i+1)+' / '+L.length;document.getElementById('end').style.display=i==L.length-1?'block':'none';}
 function flip(){document.getElementById('card').classList.toggle('open')}
 function go(d){i=Math.max(0,Math.min(L.length-1,i+d));show()}
