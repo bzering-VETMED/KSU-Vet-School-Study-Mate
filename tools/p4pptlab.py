@@ -99,7 +99,7 @@ if __name__=='__main__':
         import p4lec; best+=p4lec.eye(31); extra+=p4lec.eye_tagged()
     import p4guide                                # lab-guide drawings (notes PDF) fill terms no photo shows
     A='/mnt/user-data/attachments/31594bc3-9d6f-5c02-a55e-32953ff4d455/'
-    GP={30:A+'4999cb83-Lab_30.pdf',31:A+'f22d97f5-Lab_31.pdf',32:A+'f870d29f-Lab_32.pdf'}
+    GP={30:A+'4999cb83-Lab_30.pdf',31:A+'f22d97f5-Lab_31.pdf',32:A+'f870d29f-Lab_32.pdf',33:A+'5536940a-Lab_33.pdf',34:A+'eacfa4d6-Lab_34.pdf',35:A+'f54bb4ad-Lab_35.pdf'}
     if lab in GP and os.path.exists(GP[lab]):
         have={t for c in best for t in c['terms']}; gc=p4guide.cards(GP[lab],lab,f'p4g{lab}')+(p4guide.cards(A+'288bd0ef-Lab_29.pdf',31,'p4g29x') if lab==31 else [])
         best2,gx=p4guide.fill([c for c in best],gc); best=best2; extra+=gx
