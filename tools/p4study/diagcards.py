@@ -95,7 +95,13 @@ def make(key,keep,out):
     im=Image.fromarray(cv2.inpaint(np.array(im)[...,::-1].copy(),msk,7,cv2.INPAINT_TELEA)[...,::-1])
   CROP={'g31':(0,0,940,655),'g14':(110,30,960,790),'g15':(150,300,1010,1040)}
   if key in LEAD:
-    a2=np.array(im).astype(int); wh=(a2.min(2)>205)&((a2.max(2)-a2.min(2))<16)
+    a2=np.array(im).astype(int)
+    if key=='g14':
+      keepcols=np.zeros(a2.shape[1],bool)
+      for num,(x,y,w,h) in zip(ORDER[key],bs):
+        if num in keep: keepcols[max(0,x-4):x+w+4]=True
+      a2[792:,~keepcols]=255
+    wh=(a2.min(2)>205)&((a2.max(2)-a2.min(2))<16)
     from scipy import ndimage as _nd
     lb,_=_nd.label(wh); edge=set(np.unique(np.concatenate([lb[0],lb[-1],lb[:,0],lb[:,-1]])))-{0}
     a2[np.isin(lb,list(edge))]=255
@@ -104,7 +110,7 @@ def make(key,keep,out):
     x0,y0,x1,y1=DRAW
     for num,(x,y,w,h) in zip(ORDER[key],bs):
       if num in keep: x0,y0,x1,y1=min(x0,x-12),min(y0,y-12),max(x1,x+w+12),max(y1,y+h+12)
-    im=im.crop((x0,y0,x1,y1))
+    im=im.crop((max(0,x0),max(0,y0),min(im.width,x1),min(im.height,y1)))
   elif key in CROP: im=im.crop(CROP[key])
   im.save(out,quality=92)
 if __name__=='__main__':
