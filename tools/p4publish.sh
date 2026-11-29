@@ -14,4 +14,4 @@ Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01WniGz57r7ga5VRsHeMNqsR"
 git fetch -q origin main && git rebase -q origin/main && git push -q origin HEAD:main
 H=$(git rev-parse --short=7 HEAD)
-for i in $(seq 1 30); do r=$(gh api "repos/bzering-VETMED/KSU-Vet-School-Study-Mate/actions/runs?per_page=1" --jq '.workflow_runs[0]|.head_sha[0:7]+" "+.status+" "+(.conclusion//"")'); case "$r" in $H*completed*) echo "$r"; exit 0;; esac; timeout 15 tail -f /dev/null; done
+for i in $(seq 1 30); do r=$(gh api "repos/bzering-VETMED/KSU-Vet-School-Study-Mate/actions/runs?per_page=1" --jq '.workflow_runs[0]|.head_sha[0:7]+" "+.status+" "+(.conclusion//"")'); case "$r" in $H*completed*) echo "$r"; exit 0;; esac; timeout 15 tail -f /dev/null || true; done
