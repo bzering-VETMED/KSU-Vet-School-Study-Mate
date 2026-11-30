@@ -82,6 +82,18 @@ def card(cid,label,q,img,src,name,sent,blur=()):
   ph=f'<div class="ph"><img loading="lazy" src="img/{img}?v={TS}" alt="">{bl}</div>' if img else '<div class="ph" style="padding:28px;text-align:center;background:#fdeef5;border-radius:10px;color:#b0306a;font-weight:800">📷 No picture yet: photograph it at lab</div>'
   return (f'<div class="t" id="{cid}" onclick="this.classList.toggle(\'open\')"><div class="q"><span>{label}</span>{q}</div>{ph}'
           f'<div class="src">{src}</div><div class="ans"><div class="n">{html.escape(name)}</div><div class="s">{html.escape(sent)}</div></div><div class="tap">💗 TAP TO REVEAL</div></div>')
+SSX='/tmp/claude-0/-home-claude/31594bc3-9d6f-5c02-a55e-32953ff4d455/scratchpad/ss/'
+def ss_cards():
+  from pptx import Presentation
+  P=Presentation(SSX+'ss.pptx'); out=[]
+  for i,sl in enumerate(P.slides,1):
+    if i<5: continue
+    texts=[sh.text_frame.text.strip() for sh in sl.shapes if sh.has_text_frame and sh.text_frame.text.strip()]
+    if not texts: continue
+    title=texts[0].replace('\n',' ').replace('\x0b',' ')
+    rest=' · '.join(t.replace('\n','; ').replace('\x0b',' ') for t in texts[1:] if t.lower().replace(' ','')!=title.lower().replace(' ',''))
+    out.append((i,title,rest))
+  return out
 def build():
   head=open(R+'lab34.html').read(); head=head[:head.find('<body>')].replace('Lab 34 Bold Terms','Lab 36 Bold Terms')
   cards=[]; nav=[]
@@ -97,8 +109,14 @@ def build():
     src=X+f'hi-{pg:02d}.jpg'; dst=f'l36rad_{pg:02d}.jpg'; shutil.copy(src,R+'img/'+dst)
     cards.append(card(f'r{j}',f'R{j}.',q,dst,f'📚 Dr. Cassel · Radiographic Anatomy of the Skull and Axial Skeleton · slide {pg}',a,s,ocrboxes(src)+EXTRA.get(pg,[])))
   nav.append('<a href="#r1">📡 radiology</a>')
+  cards.append('<h2 style="font-family:Fraunces,Georgia,serif;color:#512888;max-width:760px;margin:24px auto 10px">36A · Radiograph ID study set · Dr. Cassel</h2><div class="sub" style="max-width:760px;margin:0 auto 12px">One structure shaded per slide (blue or pink). Name the shaded structure; slide words blurred.</div>')
+  for j,(pg,title,rest) in enumerate(ss_cards(),1):
+    src=SSX+f's-{pg:02d}.jpg'; dst=f'l36ss_{pg:02d}.jpg'; shutil.copy(src,R+'img/'+dst)
+    q='Name the numbered structures 1–8' if pg==58 else ('Name the dental formula shown' if 48<=pg<=51 else 'Name the shaded / arrowed structure')
+    cards.append(card(f's{j}',f'S{j}.',q,dst,f'📚 Dr. Cassel · Radiographic Anatomy study set · slide {pg}',title,rest,ocrboxes(src)))
+  nav.append('<a href="#s1">🩻 study set</a>')
   body=(f'<body><a href="index.html?v={TS}" style="display:inline-block;margin:0 0 10px;padding:8px 14px;border-radius:999px;background:#f3eafb;color:#65328c;font-weight:800;text-decoration:none">← Bold Term Study Photos</a>'
-    f'<h1>Lab 36: Spinal cord + radiology</h1><div class="sub">19 spinal cord bold terms + 31 radiology cards · one target per picture · tap a card to reveal</div>'
+    f'<h1>Lab 36: Spinal cord + radiology</h1><div class="sub">19 spinal cord bold terms + radiology cards · one target per picture · tap a card to reveal</div>'
     f'<div class="nav"><details class="nav"><summary>Term list (spoilers)</summary>{" ".join(nav)}</details></div>'
     '<div class="bar"><button onclick="document.querySelectorAll(\'.t\').forEach(e=>e.classList.add(\'open\'))">Show all answers</button><button onclick="document.querySelectorAll(\'.t\').forEach(e=>e.classList.remove(\'open\'))">Hide all</button></div>'
     '<div class="fix"><h2>📷 Photograph at lab</h2><div class="h">No picture in the lab guide for these, so get them on the prosection:</div><ul><li><a href="#t1">Epidural space</a></li><li><a href="#t4">Cervical intumescence</a></li><li><a href="#t6">Conus medullaris</a></li></ul></div>'
