@@ -77,6 +77,17 @@ RAD=[ # (deck page, question, answer, sentence)
  (64,'Name this anomaly + why it matters','Sacralization of L7','Seen in German Shepherds; may predispose to cauda equina syndrome and prevent symmetrical positioning of the pelvis on VD views.'),
 ]
 EXTRA={46:[(57.5,75,6.5,8),(65,81.5,7,8),(77.5,24,15,7.5)]}
+SPEC={ # per-picture answers where one bold term covers several structures
+ 'l36_38_droot.jpg':('Dorsal root','Sensory root of the spinal nerve; carries the spinal ganglion (sensory neuron cell bodies). Joins the ventral root at the intervertebral foramen.'),
+ 'l36_38_vroot.jpg':('Ventral root','Motor root of the spinal nerve; axons from ventral horn neurons. Joins the dorsal root at the intervertebral foramen to form the spinal nerve.'),
+ 'l36_A_droot.jpg':('Dorsal root (L3)','Sensory root of the third lumbar spinal nerve, seen in the opened vertebral canal.'),
+ 'l36_A_vroot.jpg':('Ventral root (L3)','Motor root of the third lumbar spinal nerve, seen in the opened vertebral canal.'),
+ 'l36_40_10.jpg':('Dorsal rootlets','Small bundles that enter the cord along the dorsolateral sulcus and gather into the dorsal (sensory) root.'),
+ 'l36_40_11.jpg':('Ventral rootlets','Small bundles that leave the cord along the ventrolateral sulcus and gather into the ventral (motor) root.'),
+ 'l36_B_dent.jpg':('Denticulate ligament','Pia thickening on the side of the cord (cross-section view) that anchors it to the arachnoid and dura.'),
+ 'l36_A_dent.jpg':('Termination of the denticulate ligament','Where the denticulate ligament ends caudally along the cord.'),
+ 'l36_B_cc.jpg':('Central canal','Small canal in the centre of the gray matter (cross-section with meninges).'),
+}
 def card(cid,label,q,img,src,name,sent,blur=()):
   bl=''.join(f'<span class="bl" style="left:{x}%;top:{y}%;width:{w}%;height:{h}%"></span>' for x,y,w,h in blur)
   ph=f'<div class="ph"><img loading="lazy" src="img/{img}?v={TS}" alt="">{bl}</div>' if img else '<div class="ph" style="padding:28px;text-align:center;background:#fdeef5;border-radius:10px;color:#b0306a;font-weight:800">📷 No picture yet: photograph it at lab</div>'
@@ -103,7 +114,8 @@ def build():
     if not imgs: cards.append(card(f't{i}',f'{i}.','Name it: (no picture yet — find it on the prosection)','', '🧠 no photo yet',t,s)); continue
     for k,im in enumerate(imgs):
       cid=f't{i}' if k==0 else f't{i}v{k}'
-      cards.append(card(cid,f'{i}.' if k==0 else f'{i}·{k+1}.','Name it: pink pointer',im,'📖 lab guide · Figs 6-38 to 6-40 (other labels removed)',t,s))
+      n2,s2=SPEC.get(im,(t,s))
+      cards.append(card(cid,f'{i}.' if k==0 else f'{i}·{k+1}.','Name it: pink pointer',im,'📖 lab guide · Figs 6-38 to 6-40 (other labels removed)',n2,s2))
   cards.append('<h2 style="font-family:Fraunces,Georgia,serif;color:#512888;max-width:760px;margin:24px auto 10px">36A · Radiology (2 questions) · Dr. Cassel</h2><div class="sub" style="max-width:760px;margin:0 auto 12px">No bold list posted for radiology — these are the labeled radiographs from the lecture deck. Slide words are blurred; tap to reveal.</div>')
   for j,(pg,q,a,s) in enumerate(RAD,1):
     src=X+f'hi-{pg:02d}.jpg'; dst=f'l36rad_{pg:02d}.jpg'; shutil.copy(src,R+'img/'+dst)
