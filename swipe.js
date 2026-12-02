@@ -37,3 +37,5 @@
   document.addEventListener('touchend',function(e){var t=e.changedTouches[0];end(t.clientX,t.clientY)},{passive:true});
   document.addEventListener('touchcancel',function(){end(lx,ly)},{passive:true});
 })();
+/* 🔎 Load the deck term search on gross-anatomy photo decks (boldsearch.js, Dec 2 2026). */
+(function(){if(window.__bsearch||!/gross-anatomy-/.test(location.pathname))return;var s=document.createElement('script');s.src='boldsearch.js';document.head.appendChild(s)})();
