@@ -93,7 +93,7 @@ for slug,fav,T,MAIN,PH,AT,OBJ,TS in LABS:
     for t in OBJ:
         ok=t in blob; got+=ok; rows.append(f'<tr><td>{E(t)}</td><td>{"✅" if ok else "❗ missing"}</td></tr>')
     chk=f'<details class="sec chk"><summary>✅ Objective-term checklist · {got}/{len(OBJ)} covered</summary><p>Terms from the Microanatomy Exam 2 objectives list.</p><div class="tw"><table>{"".join(rows)}</table></div></details>'
-    hub=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{E(T)}</title><style>{deck.HUBCSS}</style></head><body><div class="wrap"><a class="back" href="{PRAC}?v={V}">← Back to Lab Practical 2</a><div class="hero"><h1>{fav} {E(T)}</h1><p>Small decks. Do one, take a breath, do the next. 🐾</p></div>{chk}<div class="sec main"><h2>⭐ Start here</h2><p>Active Learning + lecture images: the ones your practical is built from. Say it before you tap.</p>{"".join(links)}</div><div class="sec extra"><h2>📚 Extra · 📗 Slide Atlas</h2><p>Dr. Klimek’s atlas figures for more examples.</p>{"".join(alinks)}</div><div class="sec terms"><h2>🧠 No-image terms</h2><p>Function + one ID clue for every term.</p>{tlink}</div></div></body></html>'
+    hub=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{E(T)}</title><style>{deck.HUBCSS}</style></head><body><div class="wrap"><a class="back" href="{PRAC}?v={V}">← Back to Lab Practical 2</a><div class="hero"><h1>{fav} {E(T)}</h1><p>Small decks. Do one, take a breath, do the next. 🐾</p></div>{chk}<div class="sec main"><h2>⭐ Start here</h2><p>Active Learning + lecture images: the ones your practical is built from. Say it before you tap.</p><a href="systems-lp2-{slug}-study.html?v={V}">📄 One-page study sheet<span>all images · tap to reveal</span></a>{"".join(links)}</div><div class="sec extra"><h2>📚 Extra · 📗 Slide Atlas</h2><p>Dr. Klimek’s atlas figures for more examples.</p>{"".join(alinks)}</div><div class="sec terms"><h2>🧠 No-image terms</h2><p>Function + one ID clue for every term.</p>{tlink}</div></div></body></html>'
     open(hubfn,'w').write(hub)
     labtiles.append(f'<div class="tile"><h2>{fav} {E(T)}</h2><a href="{hubfn}?v={V}">🖼️ Image decks · terms · checklist</a></div>')
     print(slug,'main',len(MAIN),'photos',len(PH),'atlas',len(AT),'terms',len(tc),'obj',f'{got}/{len(OBJ)}',[t for t in OBJ if t not in blob])
@@ -163,3 +163,5 @@ for f in ['index.html','fall2026.html','veterinary-systems.html']:
     t=open(f).read(); open(f,'w').write(re.sub(r'href="([a-z0-9\-]+\.html)\?v=\d+"',lambda m:f'href="{m.group(1)}?v={V}"',t))
 sw=open('sw.js').read(); open('sw.js','w').write(re.sub(r"ksu-study-mate-v(\d+)-\d+",lambda m:f"ksu-study-mate-v{int(m.group(1))+1}-{V}",sw))
 print('items',n)
+
+import micro2_study  # one-page study sheets
