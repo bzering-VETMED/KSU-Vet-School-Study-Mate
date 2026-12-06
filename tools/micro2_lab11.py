@@ -37,6 +37,21 @@ MAIN=[
 ('c11/ex/q20','Spinal cord at T11: what neurons are in the circled region, and which horn holds them?','Sympathetic preganglionic neurons · lateral horn',
  'Klimek: at T11 these are sympathetic preganglionic · Basel: the lateral horn (thoracolumbar only) holds sympathetic preganglionic neurons',
  '⚠️ No clear horn bump in this image · "lateral horn" is inferred from the level, not pointed out by name','Active Learning slide 20 · Basel + Klimek in lab',1),
+('hg11/sc_septum','Spinal cord cross section (H&E): what is at the arrow?','Dorsal median septum',
+ 'Thin glial line on the DORSAL midline, from the surface down to the central canal · the ventral side has the deep, wide ventral median fissure instead',
+ 'Divides the dorsal funiculus into left and right halves','Histology Guide MHS 240 Spinal Cord (your screenshot)',0),
+('hg11/sc_lateralhorn_q','Thoracic spinal cord (myelin stain, so gray not pink): what is at the arrow?','Lateral horn',
+ 'Small side wing of gray matter between the dorsal and ventral horns · only present at thoracic + upper lumbar levels (T1–L2/L3)',
+ 'Cell bodies of preganglionic SYMPATHETIC neurons','UTHealth Neuroanatomy Online, thoracic cord (your screenshot)',0),
+('hg11/sg_low','Identify this structure (low power).','Sympathetic chain ganglion',
+ 'Elongated mass of neuron cell bodies + nerve fibers in a connective tissue capsule, outside the CNS',
+ 'Postganglionic sympathetic neurons synapse here · paravertebral chain beside the spinal cord','Histology Guide MH 059 Sympathetic Ganglia (your screenshot)',0),
+('hg11/sg_mid','Sympathetic ganglion: identify the large round cells scattered through it.','Neurons (ganglion cells) of a sympathetic ganglion',
+ 'Big cells with large round nuclei + prominent nucleoli · scattered among nerve fibers (dorsal root ganglion neurons cluster more tightly)',
+ 'Postganglionic sympathetic neurons · they receive synapses from preganglionic axons','Histology Guide MH 059 Sympathetic Ganglia (your screenshot)',0),
+('hg11/sg_high','Sympathetic ganglion (high power): name 1 and 2.','1 = neuron (ganglion cell) · 2 = satellite cell',
+ 'Neuron: big cell, eccentric nucleus, prominent nucleolus, brown lipofuscin · satellite cells: small nuclei hugging the neuron',
+ '⚠️ Sympathetic ganglion = synapses inside + eccentric nuclei · dorsal root ganglion = round central nuclei, NO synapses (sensory pass-through)','Histology Guide MH 059 Sympathetic Ganglia (your screenshot)',0),
 ]
 PHOTOS=[]
 # 📗 Slide Atlas (hint letters replaced with pink numbers)
