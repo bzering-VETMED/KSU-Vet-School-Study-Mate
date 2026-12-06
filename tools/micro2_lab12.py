@@ -22,10 +22,10 @@ MAIN=[
 ('c12/al08','Renal medulla (LUMEN lumc150): name 1–3.','1 = blood vessels (red blood cells inside) · 2 = collecting ducts (cuboidal epithelium) · 3 = thin segment of the loop of Henle (simple squamous, no red blood cells)',
  'Simple squamous lumen WITH red blood cells = blood vessel (vasa recta) · WITHOUT = thin loop · cuboidal with clear borders = collecting duct',
  'Klimek: if we want "thin segment" we will say "assume this is part of the nephron"','Active Learning slide 8 · Klimek in lab',0),
-('c12/al09','Ureter, MHS 215: name the organ and the epithelium. What do the blue arrows point to?','Ureter · transitional epithelium (urothelium) · surface (umbrella) cells holding discoidal / fusiform vesicles',
+('c12/al09','Ureter, MHS 215: name 1–3.','1 = ureter · 2 = transitional epithelium (urothelium) · 3 = surface (umbrella) cells holding discoidal / fusiform vesicles (blue arrows)',
  'Small muscular tube with a star-shaped lumen · lined by urothelium',
  'Discoidal/fusiform vesicles = stored membrane added as the cell stretches, taken back as it shrinks (Klimek)','Active Learning slide 9 · Klimek in lab',0),
-('c12/al10','Urinary bladder, MHS 214: what do the lines point to, and in which cells?','Discoidal / fusiform vesicles in the umbrella (surface) cells of the transitional epithelium (urothelium)',
+('c12/al10','Urinary bladder, MHS 214: what does 1 point to, and in which cells?','1 = discoidal / fusiform vesicles in the umbrella (surface) cells of the transitional epithelium (urothelium)',
  'Big dome-shaped surface cells, often binucleate or multinucleate',
  'Thick and relaxed (empty bladder) = many layers · stretched (full bladder) = only 2–3 layers · this slide also shows discoidal/fusiform vesicles','Active Learning slide 10',0),
 ]

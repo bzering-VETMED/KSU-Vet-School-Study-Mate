@@ -19,7 +19,7 @@ MAIN=[
 ('c11/al07','Cerebellum: name 1–5.','1 = molecular layer · 2 = Purkinje cell layer · 3 = granular layer · 4 = white matter · 5 = gray matter',
  'Pale molecular layer → single row of huge Purkinje neurons → dense tiny dark granule cells → white matter core',
  'Purkinje CELLS (cerebellum) ≠ Purkinje FIBERS (heart)','Active Learning slide 7',0),
-('c11/al08','Golgi stain (MHS 284): name this cell. What is significant about it?','Purkinje cell · the efferent (output) pathway of the cerebellar cortex',
+('c11/al08','Golgi stain (MHS 284): name cell 1. What is significant about it?','1 = Purkinje cell · the efferent (output) pathway of the cerebellar cortex',
  'Big cell body with a huge dendritic tree going into the molecular layer · axon goes through the granular layer',
  'Final common pathway out of the cerebellum (Klimek)','Active Learning slide 8',0),
 ('c11/al09','Name the outlined region. How are gray and white matter arranged here?','Brain stem · gray matter (nuclei) and white matter (tracts) are intermingled',
@@ -57,7 +57,7 @@ PHOTOS=[]
 # 📗 Slide Atlas (hint letters replaced with pink numbers)
 ATLAS=[
 ('fig/p108_f3','Rat brain (Atlas p.108, Fig 3): name 1–7.','1 = olfactory bulb · 2 = cerebrum · 3 = lateral ventricle · 4 = dentate gyrus and hippocampus · 5 = cerebellum · 6 = fourth ventricle · 7 = medulla oblongata','','','Slide Atlas p.108 Fig 3',0),
-('fig/p108_f4','Atlas p.108, Fig 4: what do the arrows mark?','Nuclei (collections of neurons) in the brain stem and the deep cerebellum','','','Slide Atlas p.108 Fig 4',0),
+('fig/p108_f4','Atlas p.108, Fig 4: what do arrows 1–3 mark?','Nuclei (collections of neurons) in the brain stem and the deep cerebellum · 1 = nucleus in the brain stem · 2 = deep cerebellar nucleus · 3 = nucleus in the brain stem','','','Slide Atlas p.108 Fig 4',0),
 ('clean/p109_f5','Cerebral cortex (Atlas p.109, Fig 5): name 1–5.','1 = molecular layer · 2 = small pyramidal layer · 3 = large pyramidal layer · 4 = multiform layer · 5 = polymorphous layer','Only molecular vs pyramidal is tested (Basel) · deep layer names vary: slide 5 = multiform, Basel = polymorphic, atlas = polymorphous','','Slide Atlas p.109 Fig 5',0),
 ('fig/p110_f7','Atlas p.110, Fig 7: name 1–4.','1 = hippocampus · 2 = dentate gyrus · 3 = choroid plexus · 4 = ependymal cells','','Choroid plexus makes most of the cerebrospinal fluid','Slide Atlas p.110 Fig 7',0),
 ('fig/p110_f8','Choroid plexus (Atlas p.110, Fig 8): name 1 and 2.','1 = ependymal cells · 2 = loose connective tissue of the pia mater around blood vessels','Cuboidal ependymal cells over a capillary-rich core','Rich blood supply lets these ependymal cells make lots of cerebrospinal fluid','Slide Atlas p.110 Fig 8',0),
