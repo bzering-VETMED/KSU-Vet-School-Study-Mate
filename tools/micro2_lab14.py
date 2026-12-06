@@ -2,10 +2,10 @@
 # Card: (image_key, question, answer, how_to_tell, function, source, verify)
 # Sources: Week 14 Active Learning (Klimek) + Lab 14 transcript (Basel lab, Klimek Active Learning) · lecture decks LC67–LC74 · Slide Atlas p.113–119
 MAIN=[
-('c14/al03','Glass slide 46 / MH 149: identify the organ. Which part is pale (top) and which is dark (bottom)?','Pituitary gland · pale top = posterior pituitary / neurohypophysis (pars nervosa) · big dark bottom = anterior pituitary / adenohypophysis (pars distalis)',
- 'Posterior is pale on H&E: few cells, mostly axons · anterior is epithelium: very cellular, stains strongly (Basel)','Size difference is just the plane of section','Active Learning slide 3 · Basel in lab',0),
-('lc/pd_vh','Pars distalis: name the 4 things you should find (pink cells, blue-purple cells, pale cells, big spaces with red blood cells).','Acidophils (pink) · basophils (blue-purple) · chromophobes (pale) · sinusoidal capillaries',
- 'Acidophils = “pro-grow” (prolactin, growth hormone) · basophils = B-FLAT · chromophobes = probably degranulated','Endocrine gland = cords and clusters of cells surrounded by capillaries','LC67 slide 7 · Basel in lab',0),
+('c14/al03','Glass slide 46 / MH 149: identify the organ, then name 1 and 2.','Pituitary gland · 1 = posterior pituitary (pars nervosa) · 2 = anterior pituitary (pars distalis)',
+ 'Posterior is pale on H&E: few cells, mostly axons · anterior is epithelium: very cellular, stains strongly (Basel)','Pars nervosa stores + releases oxytocin and antidiuretic hormone · pars distalis makes prolactin, growth hormone, FSH, LH, ACTH, TSH','Active Learning slide 3 · Basel in lab',0),
+('lc/pd_vh','Pars distalis: name 1–4.','1 = acidophil (pink) · 2 = basophil (blue-purple) · 3 = chromophobe (pale) · 4 = sinusoidal capillary (red blood cells)',
+ 'Acidophils = “pro-grow” (prolactin, growth hormone) · basophils = B-FLAT · chromophobes = probably degranulated','Acidophils = prolactin + growth hormone · basophils = FSH, LH, ACTH, TSH · sinusoids carry hormones into blood','LC67 slide 7 · Basel in lab',0),
 ('c14/al04','Pars nervosa (LUMEN, H&E): what is in the box (enlarged on the right)?','Herring bodies','Smooth pink swellings: no endothelium, no red blood cells (so not a capillary)',
  'Axon swellings storing oxytocin or vasopressin, made in the hypothalamus','Active Learning slide 4 · Basel in lab',0),
 ('c14/al05','Pars nervosa (H&E): identify the smooth pink swellings.','Herring bodies','Smooth, pink, no endothelium, no individual red blood cells · surrounding nuclei = pituicytes',
