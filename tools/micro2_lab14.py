@@ -2,7 +2,7 @@
 # Card: (image_key, question, answer, how_to_tell, function, source, verify)
 # Sources: Week 14 Active Learning (Klimek) + Lab 14 transcript (Basel lab, Klimek Active Learning) · lecture decks LC67–LC74 · Slide Atlas p.113–119
 MAIN=[
-('c14/al03','Glass slide 46 / MH 149: identify the organ, then name 1 and 2.','Pituitary gland · 1 = posterior pituitary (pars nervosa) · 2 = anterior pituitary (pars distalis)',
+('c14/al03','Glass slide 46 / MH 149: identify the organ, then name 1 and 2.','Pituitary gland · 1 = posterior pituitary / neurohypophysis (pars nervosa) · 2 = anterior pituitary / adenohypophysis (pars distalis)',
  'Posterior is pale on H&E: few cells, mostly axons · anterior is epithelium: very cellular, stains strongly (Basel)','Pars nervosa stores + releases oxytocin and antidiuretic hormone · pars distalis makes prolactin, growth hormone, FSH, LH, ACTH, TSH','Active Learning slide 3 · Basel in lab',0),
 ('lc/pd_vh','Pars distalis: name 1–4.','1 = acidophil (pink) · 2 = basophil (blue-purple) · 3 = chromophobe (pale) · 4 = sinusoidal capillary (red blood cells)',
  'Acidophils = “pro-grow” (prolactin, growth hormone) · basophils = B-FLAT · chromophobes = probably degranulated','Acidophils = prolactin + growth hormone · basophils = FSH, LH, ACTH, TSH · sinusoids carry hormones into blood','LC67 slide 7 · Basel in lab',0),
