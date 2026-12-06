@@ -36,6 +36,8 @@ import deck
 from micro2_lab9 import MAIN as L9MAIN,PHOTOS as L9PH,ATLAS as L9AT,EXAM as L9EX,OBJ as L9OBJ
 from micro2_lab11 import MAIN as L11MAIN,PHOTOS as L11PH,ATLAS as L11AT,EXAM as L11EX,OBJ as L11OBJ
 from micro2_lab12 import MAIN as L12MAIN,PHOTOS as L12PH,ATLAS as L12AT,EXAM as L12EX,OBJ as L12OBJ
+from micro2_lab14 import MAIN as L14MAIN,PHOTOS as L14PH,ATLAS as L14AT,EXAM as L14EX,OBJ as L14OBJ,REVIEW as L14REV
+from micro1_data import DECKS as M1DECKS
 SRC=os.environ.get('MIC2_SRC','/tmp/mic2')
 def asset(key,w=1300):
     dst=f'assets/mic2_{key.replace("/","_")}.jpg'
@@ -65,7 +67,8 @@ def termcards(secs):
     return out
 LABS=[('lab9','🫁','Lab 9 · Respiratory System',L9MAIN,L9PH,L9AT,L9OBJ,[x for x in FUNCS2 if x[0].startswith('🫁')]),
 ('lab11','🧠','Lab 11 · Central Nervous System',L11MAIN,L11PH,L11AT,L11OBJ,[x for x in FUNCS2 if x[0].startswith('🧠 Central')]),
-('lab12','🫘','Lab 12 · Urinary System',L12MAIN,L12PH,L12AT,L12OBJ,[x for x in FUNCS2 if x[0].startswith('🫘')])]
+('lab12','🫘','Lab 12 · Urinary System',L12MAIN,L12PH,L12AT,L12OBJ,[x for x in FUNCS2 if x[0].startswith('🫘')]),
+('lab14','🧪','Lab 14 · Endocrine System',L14MAIN,L14PH,L14AT,L14OBJ,[x for x in FUNCS2 if x[0].startswith('🧪')])]
 labtiles=[]
 for slug,fav,T,MAIN,PH,AT,OBJ,TS in LABS:
     hubfn=f'systems-lp2-{slug}-images.html'; links=[];alltext=[]
@@ -95,7 +98,7 @@ for slug,fav,T,MAIN,PH,AT,OBJ,TS in LABS:
     print(slug,'main',len(MAIN),'photos',len(PH),'atlas',len(AT),'terms',len(tc),'obj',f'{got}/{len(OBJ)}',[t for t in OBJ if t not in blob])
 # 📝 practice exams: Active Learning quizzes
 exlinks=[]
-for wk,EXL in ((9,L9EX),(11,L11EX),(12,L12EX)):
+for wk,EXL in ((9,L9EX),(11,L11EX),(12,L12EX),(14,L14EX)):
     ec=[]
     for num,q,a,tell,fn_,ans in EXL:
         facts=[]
@@ -106,11 +109,41 @@ for wk,EXL in ((9,L9EX),(11,L11EX),(12,L12EX)):
     EXF=f'systems-lp2-exam-al{wk}.html'
     deckpage(EXF,f'📝 Lab {wk} Active Learning Quiz',f'{len(ec)} questions · ✅ answers confirmed with the transcript · free response: say it first',ec,PRAC,'Lab Practical 2')
     exlinks.append(f'<a href="{EXF}?v={V}">Lab {wk} Active Learning · {len(ec)} Q ✅</a>')
+# 🔁 review section: Lab 14 Active Learning review questions + Practical 1 cards shuffled together
+rc=[]
+for num,q,a,tell,fn_,ans in L14REV:
+    facts=[]
+    if tell: facts.append(('🔎 How do you know?',tell))
+    if fn_: facts.append(('💡 Remember',fn_))
+    facts.append(('📄 Source','Week 14 Active Learning slide %d · confirmed in transcript'%num))
+    rc.append(deck.img_card_facts(f'Slide {num} · {q}',asset(f'c14/ex/q{num:02d}'),a,'',None,facts))
+REVHUB='systems-lp2-review.html'; REVQ='systems-lp2-exam-review14.html'
+deckpage(REVQ,'🔁 Review questions · Week 14 Active Learning',f'{len(rc)} questions from Labs 2, 3, 4 & 7 · ✅ confirmed with the transcript · Dr. Klimek’s picks for review',rc,REVHUB,'Review section')
+import random
+mix=[]
+for slug,title,fav,cards in M1DECKS:
+    for c in cards:
+        if not c[0]: continue
+        dst=f'assets/mic1_{c[0].replace("/","_")}.jpg'
+        if not os.path.exists(dst): continue
+        facts=[]
+        if c[3]: facts.append(('🔎 How do you know?',c[3]))
+        if c[4]: facts.append(('💡 Function / remember',c[4]))
+        facts.append(('📄 From',title))
+        mix.append(deck.img_card_facts(c[1],dst,c[2],'',None,facts))
+random.Random(7).shuffle(mix)
+mlinks=[]
+for i,blk in enumerate(chunk(mix,15),1):
+    fn=f'systems-lp2-review-mix{i}.html'
+    deckpage(fn,f'🔀 Review mix {i}',f'Practical 1 image cards, all labs shuffled · {len(blk)} cards',blk,REVHUB,'Review section')
+    mlinks.append(f'<a href="{fn}?v={V}">🔀 Mix {i}<span>{len(blk)} cards</span></a>')
+rev=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>🔁 Review · Labs 1–7</title><style>{deck.HUBCSS}</style></head><body><div class="wrap"><a class="back" href="{PRAC}?v={V}">← Back to Lab Practical 2</a><div class="hero"><h1>🔁 Review · Labs 1, 2, 3, 4 & 7</h1><p>20–25% of this exam is review from the first half (Dr. Basel, Lab 14). 🐾</p></div><div class="sec main"><h2>⭐ Start here</h2><p>Dr. Klimek’s review questions from the Week 14 Active Learning.</p><a href="{REVQ}?v={V}">📝 Review questions<span>{len(rc)} Q ✅</span></a></div><div class="sec extra"><h2>🔀 Mixed review</h2><p>All your Practical 1 image cards, shuffled across labs, so it feels like the real exam.</p>{"".join(mlinks)}</div><div class="sec terms"><h2>📚 From Practical 1</h2><p>Old exams, functions and layers.</p><a href="systems-lp1-exam2025.html?v={V}">📝 2025 practical</a><a href="systems-lp1-exam2b.html?v={V}">📝 Practical 2b</a><a href="systems-lp1-functions.html?v={V}">🧠 Functions review</a><a href="systems-lp1-layers1.html?v={V}">🧅 Layers 1</a><a href="systems-lp1-layers2.html?v={V}">🧅 Layers 2</a><a href="systems-lab-practical1.html?v={V}">🔬 Practical 1 hub (lab decks)</a></div></div></body></html>'
+open(REVHUB,'w').write(rev)
+print('review',len(rc),'mix',len(mix))
 tiles=[f'<div class="tile"><h2>🧠 Functions review</h2><a href="{FS}?v={V}">One page · tap to reveal · {n} items</a></div>',
 f'<div class="tile"><h2>📝 Practice exams</h2>{"".join(exlinks)}</div>']+labtiles+[
-'<div class="tile"><h2>🔁 Review labs 1, 2, 3, 4 & 7 (~10 Q)</h2><a href="systems-lab-practical1.html?v='+V+'">Practical 1 image cards + layers</a></div>',
-'<div class="tile"><h2>⏳ Coming next</h2><p class="soon">Lab 14 Endocrine (built when its Active Learning + transcript arrive)</p></div>']
-prac=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>🔬 Systems I · Lab Practical 2</title><style>body{{margin:0;background:#fff9fd;color:#493451;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}}.wrap{{max-width:1000px;margin:auto;padding:18px}}.hero{{color:#fff;background:linear-gradient(135deg,#5d347e,#8855b8 55%,#df78ad);padding:24px;border-radius:24px}}.hero h1{{margin:0}}.grid{{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px}}.tile{{background:#fff;border:1px solid #eadff2;border-radius:18px;padding:18px}}.tile h2{{color:#70428f;margin:0 0 10px;font-size:20px}}.tile a{{display:block;text-decoration:none;margin:7px 0;padding:10px;border-radius:12px;background:#f7eefb;color:#70428f;font-weight:800}}.soon{{margin:0;color:#786c7c;font-size:15px}}.note{{margin-top:14px;background:#fff;border:1px dashed #eadff2;border-radius:16px;padding:12px 14px;font-size:15px}}@media(max-width:700px){{.grid{{grid-template-columns:1fr}}}}</style></head><body><div class="wrap"><a href="systems-lab.html?v={V}" style="display:inline-block;margin:0 0 10px;padding:8px 14px;border-radius:999px;background:#f3eafb;color:#65328c;font-weight:800;text-decoration:none">← Back to Systems Lab</a><div class="hero"><h1>🔬 Veterinary Systems I · Lab Practical 2</h1><p>Microanatomy Exam 2 · Labs 9, 11, 12 & 14 + review of 1, 2, 3, 4 & 7 · 50 images, fill-in-the-blank</p></div><div class="note">~40 questions from Labs 9, 11, 12, 14 · ~10 cumulative review (Dr. Basel, Lab 9). Spell it exactly; there's no word bank. Lab 13 (Urinalysis) is NOT on this exam.</div><div class="grid">{"".join(tiles)}</div></div></body></html>'''
+f'<div class="tile"><h2>🔁 Review · Labs 1, 2, 3, 4 & 7</h2><a href="{REVHUB}?v={V}">Review questions + shuffled Practical 1 cards</a></div>']
+prac=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>🔬 Systems I · Lab Practical 2</title><style>body{{margin:0;background:#fff9fd;color:#493451;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}}.wrap{{max-width:1000px;margin:auto;padding:18px}}.hero{{color:#fff;background:linear-gradient(135deg,#5d347e,#8855b8 55%,#df78ad);padding:24px;border-radius:24px}}.hero h1{{margin:0}}.grid{{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px}}.tile{{background:#fff;border:1px solid #eadff2;border-radius:18px;padding:18px}}.tile h2{{color:#70428f;margin:0 0 10px;font-size:20px}}.tile a{{display:block;text-decoration:none;margin:7px 0;padding:10px;border-radius:12px;background:#f7eefb;color:#70428f;font-weight:800}}.soon{{margin:0;color:#786c7c;font-size:15px}}.note{{margin-top:14px;background:#fff;border:1px dashed #eadff2;border-radius:16px;padding:12px 14px;font-size:15px}}@media(max-width:700px){{.grid{{grid-template-columns:1fr}}}}</style></head><body><div class="wrap"><a href="systems-lab.html?v={V}" style="display:inline-block;margin:0 0 10px;padding:8px 14px;border-radius:999px;background:#f3eafb;color:#65328c;font-weight:800;text-decoration:none">← Back to Systems Lab</a><div class="hero"><h1>🔬 Veterinary Systems I · Lab Practical 2</h1><p>Microanatomy Exam 2 · Labs 9, 11, 12 & 14 + review of 1, 2, 3, 4 & 7 · 50 images, fill-in-the-blank</p></div><div class="note">~75–80% new (Labs 9, 11, 12, 14) · ~20–25% review from the first half (Dr. Basel, Lab 14) · 11:00–1:20, images on the computer, write answers on the sheet. Spell it exactly; there's no word bank. Lab 13 (Urinalysis) is NOT on this exam.</div><div class="grid">{"".join(tiles)}</div></div></body></html>'''
 open(PRAC,'w').write(prac)
 
 s=open('systems-lab.html').read()
