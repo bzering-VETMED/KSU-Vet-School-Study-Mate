@@ -38,6 +38,7 @@ from micro2_lab11 import MAIN as L11MAIN,PHOTOS as L11PH,ATLAS as L11AT,EXAM as 
 from micro2_lab12 import MAIN as L12MAIN,PHOTOS as L12PH,ATLAS as L12AT,EXAM as L12EX,OBJ as L12OBJ
 from micro2_lab14 import MAIN as L14MAIN,PHOTOS as L14PH,ATLAS as L14AT,EXAM as L14EX,OBJ as L14OBJ,REVIEW as L14REV
 from micro1_data import DECKS as M1DECKS
+from micro2_old import E25,E24
 SRC=os.environ.get('MIC2_SRC','/tmp/mic2')
 def asset(key,w=1300):
     dst=f'assets/mic2_{key.replace("/","_")}.jpg'
@@ -140,6 +141,14 @@ for i,blk in enumerate(chunk(mix,15),1):
 rev=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>🔁 Review · Labs 1–7</title><style>{deck.HUBCSS}</style></head><body><div class="wrap"><a class="back" href="{PRAC}?v={V}">← Back to Lab Practical 2</a><div class="hero"><h1>🔁 Review · Labs 1, 2, 3, 4 & 7</h1><p>20–25% of this exam is review from the first half (Dr. Basel, Lab 14). 🐾</p></div><div class="sec main"><h2>⭐ Start here</h2><p>Dr. Klimek’s review questions from the Week 14 Active Learning.</p><a href="{REVQ}?v={V}">📝 Review questions<span>{len(rc)} Q ✅</span></a></div><div class="sec extra"><h2>🔀 Mixed review</h2><p>All your Practical 1 image cards, shuffled across labs, so it feels like the real exam.</p>{"".join(mlinks)}</div><div class="sec terms"><h2>📚 From Practical 1</h2><p>Old exams, functions and layers.</p><a href="systems-lp1-exam2025.html?v={V}">📝 2025 practical</a><a href="systems-lp1-exam2b.html?v={V}">📝 Practical 2b</a><a href="systems-lp1-functions.html?v={V}">🧠 Functions review</a><a href="systems-lp1-layers1.html?v={V}">🧅 Layers 1</a><a href="systems-lp1-layers2.html?v={V}">🧅 Layers 2</a><a href="systems-lab-practical1.html?v={V}">🔬 Practical 1 hub (lab decks)</a></div></div></body></html>'
 open(REVHUB,'w').write(rev)
 print('review',len(rc),'mix',len(mix))
+for yr,EL in (('2024',E24),('2025',E25)):
+    oc=[]
+    for num,a,tell,conf in EL:
+        facts=[('🔎 How do you know?',tell),('📄 Key',f'{conf} No official key · answered from transcripts + Active Learning keys (✅ sure · 🟡 likely · ❓ unsure)')]
+        oc.append(deck.img_card_facts(f'{yr} · Q{num} · Answer the question in the image',asset(f'old/e{yr[2:]}_q{num:02d}',1400),a,'',None,facts))
+    OF=f'systems-lp2-oldexam{yr}.html'
+    deckpage(OF,f'📝 {yr} Lab Exam 2 (old exam)',f'{len(oc)} questions · no official key: ✅ sure · 🟡 likely · ❓ ask',oc,PRAC,'Lab Practical 2')
+    exlinks.insert(0,f'<a href="{OF}?v={V}">⭐ {yr} old Lab Exam 2 · {len(oc)} Q</a>')
 tiles=[f'<div class="tile"><h2>🧠 Functions review</h2><a href="{FS}?v={V}">One page · tap to reveal · {n} items</a></div>',
 f'<div class="tile"><h2>📝 Practice exams</h2>{"".join(exlinks)}</div>']+labtiles+[
 f'<div class="tile"><h2>🔁 Review · Labs 1, 2, 3, 4 & 7</h2><a href="{REVHUB}?v={V}">Review questions + shuffled Practical 1 cards</a></div>']
