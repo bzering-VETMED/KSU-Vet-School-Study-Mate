@@ -65,3 +65,42 @@ for slug,fav,T,MAIN,ATLAS in LABS:
 <h2>⭐ Active Learning + lecture images</h2><div class="grid">{items(MAIN)}</div>
 <h2>📗 Slide Atlas images</h2><div class="grid">{items(ATLAS)}</div></div><script>{JS}</script></body></html>'''
     open(f'systems-lp2-{slug}-study.html','w').write(page); print(slug,len(MAIN)+len(ATLAS))
+
+# ---- 🔁 Review labs (Practical 1 material: Labs 1, 2, 3, 4, 7) ----
+import micro1_data as M1
+from micro2_lab14 import REVIEW as R14
+FMAP={'lab1':[0],'lab2':[1,2],'lab3':[3,4,5],'lab4':[6,7],'lab7':[8,9]}
+REVHUB='systems-lp2-review.html'
+revlinks=[]
+for slug,title,fav,cards in M1.DECKS:
+    fq=''.join(f'<h3 style="margin:10px 0 4px">{E(M1.FUNCS[i][0])}</h3>'+''.join(row(E(t),f) for t,f in M1.FUNCS[i][1]) for i in FMAP[slug])
+    its=[]
+    for c in cards:
+        if not c[0]: continue
+        img=f'assets/mic1_{c[0].replace("/","_")}.jpg'
+        if not os.path.exists(img): print('missing',img); continue
+        its.append(f'<div class="it"><img src="{img}?v={V}" loading="lazy"><div class="q">{E(c[1])}</div>{row("🏷️ Answer",c[2])}{row("🔎 ID clue",c[3])}{row("💡 Function",c[4])}</div>')
+    warn='<p style="background:#fde3f1;color:#241a2e;border-radius:10px;padding:8px 12px"><b>⚠️ Your weak spot:</b> Practical 1 misses #6, 7, 8, 14, 17 were here. Check cell height vs width: cuboidal ≈ as tall as wide · columnar = taller than wide.</p>' if slug=='lab2' else ''
+    fn=f'systems-lp2-rev{slug[3:]}-study.html'
+    page=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{fav} Review {E(title)}</title><style>{CSS}</style></head><body><div class="wrap"><a class="back" href="{REVHUB}?v={V}">← Back to Review section</a>
+<div class="hero"><h1>🔁 {E(title)} · review study sheet</h1><p>Review from Practical 1 (20–25% of Tuesday). Say <b>name → ID clue → function</b>, then tap.</p></div>{warn}
+<div class="bar"><button id="h">🙈 Hide all</button><button id="s">👀 Show all</button><span class="c" id="c"></span></div>
+<h2>💡 Function questions he could ask</h2><div class="it fq">{fq}</div>
+<h2>🖼️ All images ({len(its)})</h2><div class="grid">{"".join(its)}</div></div><script>{JS}</script></body></html>'''
+    open(fn,'w').write(page); print(fn,len(its))
+    revlinks.append(f'<a href="{fn}?v={V}">{"⚠️ " if slug=="lab2" else ""}📄 {E(title)}<span>{len(its)} images</span></a>')
+# Week 14 review questions sheet
+its=[]
+for num,q,a,tell,rem,_ in R14:
+    img=f'assets/mic2_c14_ex_q{num:02d}.jpg'
+    its.append(f'<div class="it"><img src="{img}?v={V}" loading="lazy"><div class="q">Slide {num} · {E(q)}</div>{row("🏷️ Answer",a)}{row("🔎 ID clue",tell)}{row("💡 Remember",rem)}</div>')
+open('systems-lp2-rev14-study.html','w').write(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>🔁 Klimek review questions · Study sheet</title><style>{CSS}</style></head><body><div class="wrap"><a class="back" href="{REVHUB}?v={V}">← Back to Review section</a>
+<div class="hero"><h1>🔁 Dr. Klimek’s review picks · study sheet</h1><p>Week 14 Active Learning review questions (✅ confirmed with the transcript).</p></div>
+<div class="bar"><button id="h">🙈 Hide all</button><button id="s">👀 Show all</button><span class="c" id="c"></span></div><div class="grid">{"".join(its)}</div></div><script>{JS}</script></body></html>''')
+revlinks.insert(0,f'<a href="systems-lp2-rev14-study.html?v={V}">⭐ 📄 Dr. Klimek’s review picks<span>{len(its)} images</span></a>')
+h=open(REVHUB).read()
+import re
+blk=f'<div class="sec main"><h2>📄 One-page study sheets</h2><p>Every Practical 1 image, tap to reveal, plus the function questions. Start with Lab 2.</p>{"".join(revlinks)}</div>'
+h=re.sub(r'<div class="sec main"><h2>📄 One-page study sheets</h2>.*?</div>','',h,flags=re.S)
+h=h.replace('<div class="sec main"><h2>⭐ Start here</h2>',blk+'<div class="sec main"><h2>⭐ Start here</h2>',1)
+open(REVHUB,'w').write(h)
