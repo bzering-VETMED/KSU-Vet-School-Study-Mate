@@ -165,3 +165,4 @@ sw=open('sw.js').read(); open('sw.js','w').write(re.sub(r"ksu-study-mate-v(\d+)-
 print('items',n)
 
 import micro2_study  # one-page study sheets
+import micro2_mock  # mock practicals
