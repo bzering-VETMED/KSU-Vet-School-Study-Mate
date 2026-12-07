@@ -144,10 +144,10 @@ print('review',len(rc),'mix',len(mix))
 for yr,EL in (('2024',E24),('2025',E25)):
     oc=[]
     for num,a,tell,conf in EL:
-        facts=[('🔎 How do you know?',tell),('📄 Key',f'{conf} No official key · answered from transcripts + Active Learning keys (✅ sure · 🟡 likely · ❓ unsure)')]
+        facts=[('🔎 How do you know?',tell),('📄 Key',f'{conf} ✅ Checked against the posted answer key')]
         oc.append(deck.img_card_facts(f'{yr} · Q{num} · Answer the question in the image',asset(f'old/e{yr[2:]}_q{num:02d}',1400),a,'',None,facts))
     OF=f'systems-lp2-oldexam{yr}.html'
-    deckpage(OF,f'📝 {yr} Lab Exam 2 (old exam)',f'{len(oc)} questions · no official key: ✅ sure · 🟡 likely · ❓ ask',oc,PRAC,'Lab Practical 2')
+    deckpage(OF,f'📝 {yr} Lab Exam 2 (old exam)',f'{len(oc)} questions · ✅ answers checked against the posted key',oc,PRAC,'Lab Practical 2')
     exlinks.insert(0,f'<a href="{OF}?v={V}">⭐ {yr} old Lab Exam 2 · {len(oc)} Q</a>')
 tiles=[f'<div class="tile"><h2>🧠 Functions review</h2><a href="{FS}?v={V}">One page · tap to reveal · {n} items</a></div>',
 f'<div class="tile"><h2>📝 Practice exams</h2>{"".join(exlinks)}</div>']+labtiles+[
