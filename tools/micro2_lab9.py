@@ -43,9 +43,9 @@ MAIN=[
 ('c9/l39_15','Identify airway 1 and name the structures at 2.','1 = alveolar duct · 2 = smooth muscle knobs (at the tips of the septa)',
  'Wall is almost all alveoli · smooth muscle KNOBS at the tips of the septa',
  'Exchange airway','LC39 slides 14–15',0),
-('c9/l39_19','Name space 1 and cells 2 and 3.','1 = alveolus · 2 = type I pneumocyte (flat, squamous) · 3 = type II pneumocyte (round, in the corner)',
- 'Type II = round/cuboidal cell in the CORNER, foamy cytoplasm · type I = thin flat nucleus (hard to tell from endothelium)',
- 'Type I = lung half of the blood–air barrier · type II = surfactant + stem cell','LC39 slide 19 · Basel in lab',0),
+('c9/l39_19','Name space 1, cell 2, and the cells at both 3s.','1 = alveolus · 2 = type I pneumocyte (flat, squamous) · 3 = alveolar macrophages (dust cells)',
+ 'Macrophage = rounded cell sitting IN the alveolar space or bulging off the wall, dark/brown granular cytoplasm · type I = thin flat nucleus in the wall · type II (not marked here) = cuboidal, foamy, in the corners, part of the wall',
+ 'Type I = lung half of the blood–air barrier · macrophages = phagocytose dust/debris (clean the alveoli) · type II = surfactant + stem cell','LC39 slide 19 · Basel in lab',0),
 ('fig/p100_f6','Bronchus wall (Atlas p.100, Fig 6): name 1–8.','1 = epithelium · 2 = lamina propria · 3 = muscularis mucosa · 4 = mucosa · 5 = submucosa · 6 = submucosal glands · 7 = cartilage · 8 = adventitia',
  'Glands → submucosa · cartilage → in the adventitia (Basel)','Layers of a tubular organ: mucosa → submucosa → adventitia (or serosa)','Slide Atlas p.100 Fig 6',0),
 ]
