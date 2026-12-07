@@ -81,7 +81,7 @@ REVIEW=[
 (33,'Review: identify this structure from an esophagus.','Skeletal muscle cell (fiber)','Punctate dots = cross-sectioned myofibrils · nuclei at the periphery','Smooth muscle sits nearby',None),
 (34,'Review: specifically identify the layer of the perichondrium at the arrow.','Chondrogenic (cellular) layer','Deeper layer next to the cartilage · fibrous layer = flat fibroblasts on the outside','⚠️ not fibrous',None),
 (35,'Review: identify the organ.','Spleen','White pulp scattered everywhere · no cortex/medulla (thymus has lobules with cortex + medulla)','',None),
-(36,'Review: which area is PALS? (A, B)','A','Periarteriolar lymphoid sheath = sleeve of lymphocytes around the arteriole · B = nodule with germinal center (nodular white pulp)','',None),
+(36,'Review: which area is PALS? (A, B)','B','Periarteriolar lymphoid sheath = sleeve of lymphocytes hugging the central arteriole (pink diagonal streak cut lengthwise, plus small round cross-sections next to B) · A = rounded nodule around a paler germinal center (nodular white pulp)','',None),
 (37,'Review: identify the bone cells at the arrows.','Osteoclasts','Flat/cuboidal cells lining bone = osteoblasts · cell in a lacuna = osteocyte','',None),
 (38,'Review: identify the gland in thick skin. Be specific.','Merocrine (eccrine) sweat gland','No hair in thick skin → no apocrine sweat glands','',None),
 (39,'Review: identify the cell.','Myoepithelial cell','Nuclei at the base of the secretory end pieces · contractile but part of the epithelium','',None),

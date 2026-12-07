@@ -48,7 +48,7 @@ E25=[
 (44,'Myoepithelial cell','Flat nucleus at the base of the secretory unit','🟡'),
 (45,'A','Sebaceous gland next to the hair follicle = holocrine · B = sweat gland','✅'),
 (46,'C','Lymph node: capsule + nodules at the periphery · B = thymus lobules · A = spleen','🟡'),
-(47,'B','PALS = lymphocyte sleeve around the central arteriole · A = big nodule','🟡'),
+(47,'B','PALS = lymphocyte sleeve hugging the central arteriole · A = big nodule around a germinal center','✅'),
 (48,'Osteocyte','Cell inside a lacuna in the bone matrix','🟡'),
 (49,'A, B and C','Skeletal (A) and cardiac (B, C in cross section) are striated','🟡'),
 (50,'Distal convoluted tubule? (or arteriole)','Low cuboidal/flat lining, clean lumen','❓'),
