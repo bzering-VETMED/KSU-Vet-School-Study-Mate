@@ -166,3 +166,4 @@ print('items',n)
 
 import micro2_study  # one-page study sheets
 import micro2_mock  # mock practicals
+import micro2_nalani  # NALANI practice exams
