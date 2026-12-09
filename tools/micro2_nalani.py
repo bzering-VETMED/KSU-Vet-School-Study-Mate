@@ -2,6 +2,7 @@
 import sys,os,random,re
 sys.path.insert(0,os.path.dirname(__file__))
 from micro2_study import CSS,JS,E,V,row
+J2="const A=[...document.querySelectorAll('.a')],I=[...document.querySelectorAll('.it')],c=document.getElementById('c');function u(){c.textContent=I.filter(x=>x.querySelector('.a.on')).length+' / '+I.length+' questions checked'}\nA.forEach(x=>x.onclick=()=>{x.classList.toggle('on');u()});document.getElementById('h').onclick=()=>{A.forEach(x=>x.classList.remove('on'));u()};document.getElementById('s').onclick=()=>{A.forEach(x=>x.classList.add('on'));u()};u()"
 from micro2_mock import pool_new,pool_rev
 A=lambda k:f'assets/mic2_{k.replace("/","_")}.jpg'
 B=lambda k:f'assets/mic1_{k.replace("/","_")}.jpg'
@@ -93,7 +94,7 @@ for k in (1,2,3):
     fn=f'systems-lp2-nalani{k}.html'
     open(fn,'w').write(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>NALANI practice exam {k}</title><style>{CSS}</style></head><body><div class="wrap"><a class="back" href="systems-lab-practical2.html?v={V}">← Back to Lab Practical 2</a>
 <div class="hero"><h1>🌺 NALANI practice exam #{k}</h1><p>50 questions · 30 follow this year’s exam blueprint (endocrine, respiratory, nervous, urinary, skin, heart, spleen, blood-air barrier, osteon) + 20 extra. Write answers first, then tap.</p></div>
-<div class="bar"><button id="h">🙈 Hide all</button><button id="s">👀 Show all</button><span class="c" id="c"></span></div><div class="grid">{its}</div></div><script>{JS}</script></body></html>''')
+<div class="bar"><button id="h">🙈 Hide all</button><button id="s">👀 Show all</button><span class="c" id="c"></span></div><div class="grid">{its}</div></div><script>{J2}</script></body></html>''')
     links.append(f'<a href="{fn}?v={V}">🌺 NALANI practice exam #{k}<span>50 Q</span></a>')
 h=open('systems-lab-practical2.html').read()
 h=re.sub(r'<div class="tile"><h2>🌺 NALANI practice exams</h2>.*?</div>','',h,flags=re.S)

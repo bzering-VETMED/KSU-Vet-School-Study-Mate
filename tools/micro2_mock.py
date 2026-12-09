@@ -2,6 +2,7 @@
 import sys,os,random,html
 sys.path.insert(0,os.path.dirname(__file__))
 from micro2_study import CSS,JS,E,V,row
+J2="const A=[...document.querySelectorAll('.a')],I=[...document.querySelectorAll('.it')],c=document.getElementById('c');function u(){c.textContent=I.filter(x=>x.querySelector('.a.on')).length+' / '+I.length+' questions checked'}\nA.forEach(x=>x.onclick=()=>{x.classList.toggle('on');u()});document.getElementById('h').onclick=()=>{A.forEach(x=>x.classList.remove('on'));u()};document.getElementById('s').onclick=()=>{A.forEach(x=>x.classList.add('on'));u()};u()"
 import micro2_lab9 as L9,micro2_lab11 as L11,micro2_lab12 as L12,micro2_lab14 as L14,micro1_data as M1
 def pool_new():
     out=[]
@@ -32,7 +33,7 @@ for k in (1,2,3):
     fn=f'systems-lp2-mock{k}.html'
     open(fn,'w').write(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>🎯 Mock practical {k}</title><style>{CSS}</style></head><body><div class="wrap"><a class="back" href="systems-lab-practical2.html?v={V}">← Back to Lab Practical 2</a>
 <div class="hero"><h1>🎯 Mock Lab Practical 2 · #{k}</h1><p>50 questions like Tuesday: 40 from Labs 9, 11, 12, 14 + 10 review. Write all 50 on paper FIRST, then tap to check. Full terms only.</p></div>
-<div class="bar"><button id="h">🙈 Hide all</button><button id="s">👀 Show all</button><span class="c" id="c"></span></div><div class="grid">{its}</div></div><script>{JS}</script></body></html>''')
+<div class="bar"><button id="h">🙈 Hide all</button><button id="s">👀 Show all</button><span class="c" id="c"></span></div><div class="grid">{its}</div></div><script>{J2}</script></body></html>''')
     links.append(f'<a href="{fn}?v={V}">🎯 Mock practical #{k}<span>50 Q</span></a>')
 MISS=[('Pars intermedia makes which hormone?','Melanocyte-stimulating hormone (melanotropes)'),
 ('Second name for chromaffin cells?','Pheochrome cells (tumor = pheochromocytoma)'),
