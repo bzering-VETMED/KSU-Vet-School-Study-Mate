@@ -68,6 +68,8 @@ T=[
  (A('fig12/f04_p92'),'Identify the vessels at 6.','Interlobular vessels','Between kidney lobules')]),
 ('Urinary',[(A('c12/al07'),'What is the function of structure 1?','Filtration of blood plasma','1 = glomerulus'),
  (A('c12/ex/q18'),'What is the function of the circled structure?','Filtration of blood plasma','Glomerulus')]),
+('Urinary',[(A('fig12/f08_p94'),'Identify the large ducts at 1, at the tip of the medulla.','Papillary collecting ducts (ducts of Bellini)','Biggest collecting ducts, in the renal papilla, opening into the pelvis'),
+ (A('fig12/f01_p91'),'Identify region 1, where the largest collecting ducts empty.','Renal papilla','Tip of the medulla pointing into the pelvis')]),
 ('Integument',[(B('lec/strata'),'Classify the epithelium of the epidermis.','Keratinized stratified squamous epithelium','Many layers, flat surface cells, keratin on top')]),
 ('Integument',[(B('w2b/15'),'What type of connective tissue makes up the pale area in the bracket (papillary layer of the dermis)?','Loose (areolar) connective tissue','Papillary layer = loose · reticular = dense irregular')]),
 ('Cardiovascular',[(B('w4/15'),'What is the function of the cells at 1?','Rapid conduction of the electrical impulse for coordinated ventricular contraction','1 = Purkinje fibers, under the endocardium')]),
