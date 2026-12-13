@@ -138,6 +138,9 @@ def pg(fn,title,sub,body,back,backlbl):
     open(fn,'w').write(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)}</title><style>{css}</style></head><body><div class="wrap"><a class="back" href="{back}?v={V}">← {backlbl}</a><div class="hero"><h1>{E(title)}</h1><p>{sub}</p></div>{body}<div class="foot">🎀 Bethany · K-State CVM Class of 2030 · 🐾</div></div><script>{js}</script>{SW}</body></html>')
 BAR='<div class="bar"><script defer src="shuffle.js"></script><button id="hide">🙈 Hide all</button><button id="all">👀 Show all</button><span class="n" id="n"></span></div>'
 links=''
+for _k in range(1,6):
+    if os.path.exists(f'systems-lec5-final{_k}.html'):
+        links+=f'<a class="tile" href="systems-lec5-final{_k}.html?v={V}"><div class="emoji">📝</div><h2>⭐ Practice Final {_k}</h2><p>33 Q · endocrine + case + review mix · tap to check</p></a>'
 if os.path.exists('systems-lec5-practice.html'):
     links+=f'<a class="tile" href="systems-lec5-practice.html?v={V}"><div class="emoji">🎯</div><h2>⭐ Final Practice Exam</h2><p>Basel-style · endocrine LC65–74 + review · tap to check · Shuffle · Misses only</p></a>'
 pg('systems-lec5-weak-terms.html','🔴 My weak spots','From the 12/12–13 drills · say it, then tap',BAR+f'<div class="sec"><table>{rows(WEAK)}</table></div>',E5,'Back to the Final')
