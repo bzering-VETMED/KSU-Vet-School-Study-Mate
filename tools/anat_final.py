@@ -60,10 +60,14 @@ for ln in md:
 if inul: out.append('</ul>')
 open('gross-anatomy-final-skim.html', 'w').write(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Skim Sheet</title><style>{CSS} li{{margin:4px 0;line-height:1.45}} ul{{padding-left:20px}}</style></head><body><div class="wrap"><a class="back" href="gross-anatomy-final.html?v={V}">← Back to the Final</a><div class="hero"><h1>👀 Skim Sheet</h1><p>Everything we did NOT quiz in chat · quick look-over</p></div><div class="note">{"".join(out)}</div></div>{SW}</body></html>')
 
+# flexor/extensor stick-figure sheet
+import anat_flexors; anat_flexors.build(CSS, V, SW)
+
 # hub
 hub = open('gross-anatomy-lecture.html').read()
 head = hub.split('<body>')[0]
-tiles = [('gross-anatomy-final-practice1.html', '🎯', 'Practice Final 1', '100 Q · blueprint-weighted'),
+tiles = [('gross-anatomy-final-flexors.html', '🦴', 'Flexors & Extensors', 'Stick figures · every joint · every muscle'),
+         ('gross-anatomy-final-practice1.html', '🎯', 'Practice Final 1', '100 Q · blueprint-weighted'),
          ('gross-anatomy-final-practice2.html', '🎯', 'Practice Final 2', '100 Q · different questions'),
          ('gross-anatomy-final-practice3.html', '🎯', 'Practice Final 3', '100 Q · different questions'),
          ('gross-anatomy-final-weak.html', '🔥', 'Weak-Spot Final', f'{len(W)} Q · every old miss, re-worded · do it last'),
