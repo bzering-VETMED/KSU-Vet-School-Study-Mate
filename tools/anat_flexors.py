@@ -64,6 +64,8 @@ def table(rows):
     h = '<tr><th style="width:17%">Joint</th><th style="width:17%">Flexor side</th><th style="color:#c2185b">FLEXORS</th><th style="color:#1565c0">EXTENSORS</th></tr>'
     return '<table>' + h + ''.join(f'<tr><td><b>{E(a)}</b></td><td><b>{E(b)}</b></td><td>{E(c)}</td><td>{E(d)}</td></tr>' for a, b, c, d in rows) + '</table>'
 
+import anat_muscle_maps
+
 def build(CSS, V, SW):
     two = '<table><tr><th>Muscle</th><th>Crosses</th><th>Action</th></tr>' + ''.join(f'<tr><td><b>{E(a)}</b></td><td>{E(b)}</td><td>{E(c)}</td></tr>' for a, b, c in TWO) + '</table>'
     tcss = 'table{width:100%;table-layout:fixed;hyphens:auto;-webkit-hyphens:auto;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:13px;margin:8px 0 14px}th,td{border:1px solid #eadcf0;padding:5px;text-align:left;vertical-align:top}th{background:#f6eefa;color:#5b2c7c}.figs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}@media(max-width:720px){.figs{grid-template-columns:1fr}}h2{color:#5b2c7c;margin:18px 0 6px}'
@@ -71,6 +73,7 @@ def build(CSS, V, SW):
 <div class="note"><b>Hooks:</b> 🦴 <b>Shoulder bends BACK, Elbow bends FRONT</b> (elbow = the exception) · 🐾 Carpus + digits bend back (palmar; digits not drawn)<br>🦵 <b>Hip and Hock flip FORWARD</b>, Stifle bends back · digits bend back (plantar)<br>➡️ The flexor sides <b>zig-zag</b> down each limb.</div>
 <div class="figs">{FORE}{HIND}</div>
 <div class="note" style="font-size:13px">🔴 Pink wedge = inside of the angle = <b>flexor surface</b> (closing it = flexion). 🔵 Opposite side = extensor surface.</div>
+{anat_muscle_maps.block()}
 <h2>Thoracic limb</h2>{table(TABLE_FORE)}
 <div class="note">Shortcut: <b>radial nerve = ALL the extensors</b> of elbow, carpus and digits. <b>Medial epicondyle = flexors, lateral epicondyle = extensors.</b></div>
 <h2>Pelvic limb</h2>{table(TABLE_HIND)}
