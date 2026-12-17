@@ -1,0 +1,3003 @@
+[
+{
+"year": "2025",
+"stem": "In a 2002 manuscript, (Current Topic in Membranes 53: 167) the laboratory of Thomas Gensch reported that DRG neurons had a cytosolic Cl- concentration of 31 mM (31 mEq/l). Use this value and your knowledge of typical extracellular Cl- concentration to calculate the Nernst potential for Cl- in these cells. (Select one correct response)",
+"opts": [
+[
+"a",
+"-49 mV"
+],
+[
+"b",
+"-34 mV"
+],
+[
+"c",
+"-20 mV"
+],
+[
+"d",
+"20 mV"
+],
+[
+"e",
+"34 mV"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"b"
+],
+"why": "Nernst for an anion: E = −61.5·log([Cl]o/[Cl]i) = −61.5·log(120/31) ≈ −36, closest to −34. (Check: with 8 mM inside the same math gives −72, the slide value.)",
+"cite": "LC35 S14 (Cl⁻ 120 out / 8 in = −72); LC34 S19 Nernst",
+"scope": "in",
+"conf": "likely",
+"flag": ""
+},
+"n": 1
+},
+{
+"year": "2025",
+"stem": "You have a cell with typical ion concentrations. The cell is at a typical resting membrane potential (~-80 mV); it appears to have some mixture of K+, Na+, and perhaps Cl- channels open in these conditions. The cell is then exposed to barium (Ba2+), which blocks most K+ channels. What will be the effect of barium on membrane potential? (Select one correct response)",
+"opts": [
+[
+"a",
+"Hyperpolarize"
+],
+[
+"b",
+"No effect"
+],
+[
+"c",
+"Depolarize"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2024"
+],
+"ctx": null,
+"a": {
+"ans": [
+"c"
+],
+"why": "K⁺ channels dominate resting permeability (PK = 1). Block them and the cell moves toward the Na⁺/Cl⁻ potentials: it depolarizes.",
+"cite": "LC35 S14–15 (resting potential, GHK); LC41 S14 (K⁺ channel loss → depolarize/longer AP)",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 2
+},
+{
+"year": "2025",
+"stem": "In the image identify which of the relationships between cells shows divergence in the pattern of cell-to-cell signaling? (Select all responses that are correct)",
+"opts": [
+[
+"a",
+"Cell 1 signaling to cells A, B and E"
+],
+[
+"b",
+"Cell 2 signaling to cells B and F"
+],
+[
+"c",
+"Cell 3 signaling to cells C, D and E"
+],
+[
+"d",
+"Cell B receiving signals from cells 1 & 2"
+],
+[
+"e",
+"Cell C receiving signals from cell 3"
+]
+],
+"multi": false,
+"img": [
+"2025_1"
+],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"a"
+],
+"why": "Divergence = ONE cell signaling to MANY. Cell 1 reaches A, B and E. Choice d is convergence (B receives from 1 and 2). Choice e is one-to-one.",
+"cite": "LC34 S2 (communication network); LC34 S12 reflex/example arcs",
+"scope": "in",
+"conf": "unsure",
+"flag": "The figure is dense: I read cell 1 as contacting A, B and E, and cell 2 as contacting only B. Check the picture and tell me if you read it differently."
+},
+"n": 3
+},
+{
+"year": "2025",
+"stem": "Sensory nerves, whose somas are in dorsal root ganglia (DRG), typically release which neurotransmitter? (Select one correct response)",
+"opts": [
+[
+"a",
+"Acetylcholine"
+],
+[
+"b",
+"GABA"
+],
+[
+"c",
+"Glutamate"
+],
+[
+"d",
+"Glycine"
+],
+[
+"e",
+"Norepinephrine"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"c"
+],
+"why": "DRG sensory neurons release glutamate at their first synapse.",
+"cite": "Transcript 18 (first synapse = glutamate, medulla for touch / dorsal horn for pain)",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 4
+},
+{
+"year": "2025",
+"stem": "Pilocarpine is a selective muscarinic acetylcholine receptor (mAchR) agonist. Your patient received a large dose of pilocarpine, which induced diaphoresis (or defecation / diarrhea), inability to control urination, miosis, bronchospasm (or bradycardia), emesis, obvious lacrimation and profuse salivation (i.e., DUMBELS). Which of the following agents can cause similar signs along with muscle weakness, ataxia and eventual skeletal muscle paralysis leading to death. (Select one correct response)",
+"opts": [
+[
+"a",
+"Atropine"
+],
+[
+"b",
+"-Bungarotoxin"
+],
+[
+"c",
+"Curare"
+],
+[
+"d",
+"Organophosphates or carbamates"
+],
+[
+"e",
+"Succinylcholine"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"d"
+],
+"why": "Cholinesterase inhibitors raise ACh everywhere: muscarinic DUMBELS PLUS nicotinic NMJ weakness/paralysis. Atropine blocks muscarinic only; curare/α-bungarotoxin block nAChR without DUMBELS; succinylcholine is a nAChR agonist.",
+"cite": "LC36–38 (NMJ, cholinesterase); S# not pulled",
+"scope": "in",
+"conf": "likely",
+"flag": ""
+},
+"n": 5
+},
+{
+"year": "2025",
+"stem": "A series of cells that express numerous ionotropic receptors are exposed simultaneously to pairs of neurotransmitters. Which pair of neurotransmitters will cause the least change in membrane potential? (Select one correct response)",
+"opts": [
+[
+"a",
+"Acetylcholine and ATP"
+],
+[
+"b",
+"Acetylcholine and glycine"
+],
+[
+"c",
+"GABA and glycine"
+],
+[
+"d",
+"GABA and glutamate"
+],
+[
+"e",
+"Glutamate and Serotonin"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2024"
+],
+"ctx": null,
+"a": {
+"ans": [
+"c"
+],
+"why": "GABA-A and GlyR are both Cl⁻ channels with ECl near resting (−75), so together they change membrane potential least. The others are cation channels that depolarize.",
+"cite": "LC36 S8, S11 (GlyR alone −74; stabilizes/shunts)",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 6
+},
+{
+"year": "2025",
+"stem": "Which ionotropic receptor might you target with selective drugs to treat anesthesia-induced or chemotherapy-induced nausea and vomiting (emesis)? (Select one correct response)",
+"opts": [
+[
+"a",
+"GABAa Receptor"
+],
+[
+"b",
+"Glutamate Receptor"
+],
+[
+"c",
+"Glycine Receptor"
+],
+[
+"d",
+"Nicotinic Acetylcholine Receptor"
+],
+[
+"e",
+"Serotonin HT3 Receptor"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"e"
+],
+"why": "5-HT3 receptor (a pentameric ligand-gated cation channel) is the antiemetic target.",
+"cite": "LC36 (5-HT3, ondansetron/granisetron/dolasetron/palonosetron)",
+"scope": "in",
+"conf": "likely",
+"flag": ""
+},
+"n": 7
+},
+{
+"year": "2025",
+"stem": "Your canine patient seems to be responding well to vincristine and cisplatin for the treatment of an abdominal tumor. However, she has terrible bouts of retching and emesis for 24 to 48 hours following each treatment. What added therapy might you provide to reduce or eliminate this adverse effect of the treatment?",
+"opts": [
+[
+"a",
+"Dramamine (used for motion sickness)"
+],
+[
+"b",
+"Gabapentin"
+],
+[
+"c",
+"Granisetron or dolasetron"
+],
+[
+"d",
+"Lidocaine"
+],
+[
+"e",
+"2-methyl serotonin"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2024"
+],
+"ctx": null,
+"a": {
+"ans": [
+"c"
+],
+"why": "Granisetron and dolasetron are 5-HT3 antagonists. Dramamine is a histamine/muscarinic drug, gabapentin is α2δ Cav, lidocaine is Nav, 2-methyl serotonin is a 5-HT3 AGONIST.",
+"cite": "LC36 (5-HT3 antagonists)",
+"scope": "in",
+"conf": "likely",
+"flag": ""
+},
+"n": 8
+},
+{
+"year": "2025",
+"stem": "Which of the following would be in the same synapse neighborhood as GABAa and /or glycine receptors? (Select one correct answer)",
+"opts": [
+[
+"a",
+"Collybistin, gephyrin, neuroligin"
+],
+[
+"b",
+"Cholinesterase, agrin and MuSK"
+],
+[
+"c",
+"Dystroglycan, nicotinic acetylcholine receptors & rapsyn"
+],
+[
+"d",
+"NMDA receptors, CB1 receptors, TRPV1"
+],
+[
+"e",
+"NMDA receptors, neuroligin, stargazin"
+]
+],
+"multi": false,
+"img": [
+"2025_2"
+],
+"rep": [
+"2024"
+],
+"ctx": null,
+"a": {
+"ans": [
+"a"
+],
+"why": "Inhibitory synapse: α-neurexin ↔ neuroligin 2 → collybistin → gephyrin → GlyR/GABA-A. b and c are the NMJ; d and e are the glutamate synapse.",
+"cite": "LC38 neighborhoods (S# not pulled)",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 9
+},
+{
+"year": "2025",
+"stem": "Which receptor type is targeted by agonists for the treatment of seizures, the reduction of anxiety and the induction of anesthesia? (Select one correct response)",
+"opts": [
+[
+"a",
+"GABAa Receptor"
+],
+[
+"b",
+"Glutamate Receptor"
+],
+[
+"c",
+"Glycine Receptor"
+],
+[
+"d",
+"Nicotinic Acetylcholine Receptor"
+],
+[
+"e",
+"Serotonin HT3 Receptor"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2024"
+],
+"ctx": null,
+"a": {
+"ans": [
+"a"
+],
+"why": "Benzodiazepines, barbiturates, volatile anesthetics and ethanol potentiate GABA-A → anticonvulsant, anxiolytic, anesthetic.",
+"cite": "LC36 (GABA-A pharmacology)",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 10
+},
+{
+"year": "2025",
+"stem": "Shown is a prototypical action potential with five labeled locations (A–E). The action potential was initiated by exposure to glutamate. Using the GHK equation with these relative permeabilities, which point is best described? PK=1, PNa=0.03, PCl=0.1, PGlutR=0.0, PCl-R=0.0, PNav=0.0, PKv=0.0",
+"opts": [
+[
+"a",
+"A"
+],
+[
+"b",
+"B"
+],
+[
+"c",
+"C"
+],
+[
+"d",
+"D"
+],
+[
+"e",
+"E"
+]
+],
+"multi": false,
+"img": [
+"2025_3"
+],
+"rep": [
+"2024"
+],
+"ctx": null,
+"a": {
+"ans": [
+"a"
+],
+"why": "Only the resting leak permeabilities are non-zero (K⁺ = 1, Na⁺ = 0.03, Cl⁻ = 0.1) and every gated channel is 0. That is the resting baseline, point A.",
+"cite": "LC35 S14–15 (resting GHK); LC39 AP graph",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 11
+},
+{
+"year": "2025",
+"stem": "Same action potential figure. Which point is best described by these coefficients? PK=1, PNa=0.03, PCl=0.1, PGlutR=0.01, PCl-R=0.0, PNav=0.10, PKv=4.0",
+"opts": [
+[
+"a",
+"A"
+],
+[
+"b",
+"B"
+],
+[
+"c",
+"C"
+],
+[
+"d",
+"D"
+],
+[
+"e",
+"E"
+]
+],
+"multi": false,
+"img": [
+"2025_3"
+],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"e"
+],
+"why": "Kv permeability (4.0) swamps everything, so the potential is pulled toward EK below the baseline: the after-hyperpolarization (undershoot), point E. Nav is only 0.10, so it is not the peak (C) and not the rising phase.",
+"cite": "LC39 AP graph (Kv open → undershoot)",
+"scope": "in",
+"conf": "likely",
+"flag": "Point D (falling phase) is the other candidate; the large Kv value with tiny Nav favors E."
+},
+"n": 12
+},
+{
+"year": "2025",
+"stem": "Which of the following are attributes of voltage sensitive ion channels? (Select ALL correct answers)",
+"opts": [
+[
+"a",
+"Activation from the resting state to the conducting state is voltage-dependent"
+],
+[
+"b",
+"Channel activity can be modulated by drugs and/or toxins"
+],
+[
+"c",
+"Highly selective for one ion or class of ions relative to other ions"
+],
+[
+"d",
+"Inactivated state is time- and voltage dependent"
+],
+[
+"e",
+"Open probability is time-dependent (inactivation: finite channel half-life)"
+]
+],
+"multi": true,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"a",
+"b",
+"c",
+"d",
+"e"
+],
+"why": "All five are textbook attributes of Nav/Kv/Cav: voltage-dependent activation, drug/toxin modulation, ion selectivity, time- and voltage-dependent inactivation.",
+"cite": "LC37 S21–22 (Nav cycle); LC37 channel overview",
+"scope": "in",
+"conf": "likely",
+"flag": ""
+},
+"n": 13
+},
+{
+"year": "2025",
+"stem": "Muscle near the neuromuscular junction (NMJ) is recorded for 8 ms in four panels (A–D) with different drugs. Which record represents the response to acetylcholine, applied at the arrow, in the presence of the nicotinic receptor blockers curare, atracurium and succinylcholine?",
+"opts": [
+[
+"a",
+"Panel A (large action potential)"
+],
+[
+"b",
+"Panel B (action potential without undershoot)"
+],
+[
+"c",
+"Panel C (flat line, no response)"
+],
+[
+"d",
+"Panel D (small depolarization only)"
+]
+],
+"multi": false,
+"img": [
+"2025_4"
+],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"c"
+],
+"why": "With the nAChRs blocked there is no end-plate depolarization at all: a flat record. (Succinylcholine is actually an agonist that causes depolarizing block, but together with curare/atracurium occupying the receptors the answer is still no response.)",
+"cite": "LC36 (curare/atracurium competitive block; succinylcholine)",
+"scope": "in",
+"conf": "likely",
+"flag": "Succinylcholine is an AGONIST (depolarizing block), not a classic antagonist. The question lumps it in; the flat record is the intended answer."
+},
+"n": 14
+},
+{
+"year": "2025",
+"stem": "Which channel type and channel state(s) determine or define the absolute refractory period? (Select one correct response)",
+"opts": [
+[
+"a",
+"Kv, Activated"
+],
+[
+"b",
+"Kv, Inactivated"
+],
+[
+"c",
+"Nav, Activated and inactivated"
+],
+[
+"d",
+"Nav, Inactivated and resting"
+],
+[
+"e",
+"Nav, Resting and activated"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2024"
+],
+"ctx": null,
+"a": {
+"ans": [
+"c"
+],
+"why": "Absolute refractory = Nav channels activated or inactivated (none can open). Relative = Kv still activated, hyperpolarization.",
+"cite": "LC39 refractory slide; AP graph",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 15
+},
+{
+"year": "2025",
+"stem": "Which channel type and channel state(s) determine or define the relative refractory period? (Select one correct response)",
+"opts": [
+[
+"a",
+"Kv, Activated"
+],
+[
+"b",
+"Kv, Inactivated"
+],
+[
+"c",
+"Nav, Activated and inactivated"
+],
+[
+"d",
+"Nav, Inactivated and resting"
+],
+[
+"e",
+"Nav, Resting and activated"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2024"
+],
+"ctx": null,
+"a": {
+"ans": [
+"a"
+],
+"why": "Relative refractory period: Kv channels still activated (hyperpolarized) so a bigger stimulus is needed.",
+"cite": "LC39 refractory slide; AP graph",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 16
+},
+{
+"year": "2025",
+"stem": "Impressive expressed a variant form of a Nav channel. In what tissue was that subunit expressed? (Select one correct response)",
+"opts": [
+[
+"a",
+"Cardiac muscle"
+],
+[
+"b",
+"Embryonic nerve"
+],
+[
+"c",
+"Nerves in the CNS"
+],
+[
+"d",
+"Nerves in the PNS"
+],
+[
+"e",
+"Skeletal muscle"
+]
+],
+"multi": false,
+"img": [
+"2025_5"
+],
+"rep": [
+"2024"
+],
+"ctx": null,
+"a": {
+"ans": [
+"e"
+],
+"why": "The stallion Impressive carried the HYPP Nav1.4 variant; Nav1.4 is the SKELETAL MUSCLE Nav channel.",
+"cite": "LC37 S21–22 (HYPP, Nav1.4 F1412L)",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 17
+},
+{
+"year": "2025",
+"stem": "The variant form of Nav1.4, which causes equine hyperkalemic periodic paralysis, and the native form of Nav1.3 both exhibit very rapid deinactivation. Nav1.3 has been associated with pathological pain in adults whereas the variant form of Nav1.4 has not been associated with neuropathic pain. What likely contributes to the difference in pain perception? (Select one correct response)",
+"opts": [
+[
+"a",
+"Nav1.3 is activated by prostaglandins and histamine, which contribute to pain, but Nav1.4 is insensitive to these pain mediators"
+],
+[
+"b",
+"Nav1.3 is expressed only in embryonic tissues"
+],
+[
+"c",
+"Nav1.4 is expressed only in horses"
+],
+[
+"d",
+"Nav1.4 is expressed only in skeletal muscles whereas Nav1.3 is expressed in nerves"
+],
+[
+"e",
+"Nav1.5, which is expressed primarily in cardiac tissue."
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2024"
+],
+"ctx": null,
+"a": {
+"ans": [
+"d"
+],
+"why": "Both reset fast, but Nav1.4 is only in skeletal muscle (no pain pathway) while Nav1.3 is expressed in nerves after injury.",
+"cite": "LC41 S12–13",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 18
+},
+{
+"year": "2025",
+"stem": "Sequence variants are often associated with a loss of function at the molecular level and a loss of tissue function. Based on your knowledge of the expression pattern of Nav subunits, which of the following Nav channel alpha subunits is least likely to be expressed as an autosomal dominant variant form in an adult patient? (hint: Could an individual survive birth and live for months-to-years without the function of this channel?) (Select one correct response)",
+"opts": [
+[
+"a",
+"Nav 1.4"
+],
+[
+"b",
+"Nav 1.5"
+],
+[
+"c",
+"Nav 1.6"
+],
+[
+"d",
+"Nav 1.7"
+],
+[
+"e",
+"Nav 1.8"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"b"
+],
+"why": "Nav1.5 is the cardiac channel: complete loss would be lethal early, so a dominant adult variant of a loss-of-function is least likely. (Nav1.4, 1.6, 1.7, 1.8 losses are survivable.)",
+"cite": "LC37–41 Nav family (S# not pulled)",
+"scope": "in",
+"conf": "unsure",
+"flag": "Real Nav1.5 variants (Brugada, LQT3) exist and are dominant but partial loss. The question’s hint (could you survive birth without this channel?) points to 1.5. Confirm against Schultz’s hint."
+},
+"n": 19
+},
+{
+"year": "2025",
+"stem": "Which type of inactivation mechanism is associated with Kv channels? (Select one correct response)",
+"opts": [
+[
+"a",
+"Ball and chain"
+],
+[
+"b",
+"Ca2+ and G-protein dependent"
+],
+[
+"c",
+"Hinged lid"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2024"
+],
+"ctx": null,
+"a": {
+"ans": [
+"a"
+],
+"why": "Kv channels inactivate by ball-and-chain (slower, ~3–10 ms). The hinged lid is Nav.",
+"cite": "Transcript 15; LC37",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 20
+},
+{
+"year": "2025",
+"stem": "The image below depicts the depolarization of a nerve terminal and the activation of channels allowing Ca2+ to enter the cell with subsequent vesicle movement and exocytosis. Which of the following cell components is affected directly by the change in local Ca2+ concentration. (Select one correct response)",
+"opts": [
+[
+"a",
+"Calmodulin-dependent protein kinase (CAM kinase)"
+],
+[
+"b",
+"Phospholipase B"
+],
+[
+"c",
+"Rab3a"
+],
+[
+"d",
+"Rabphilin"
+],
+[
+"e",
+"Synapsins"
+]
+],
+"multi": false,
+"img": [
+"2025_6"
+],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"a"
+],
+"why": "Ca²⁺ binds calmodulin → CaM kinase, which then phosphorylates synapsins and rabphilin. Rab3a, rabphilin and synapsins are downstream targets.",
+"cite": "LC40 release slides (S# not pulled); transcript 16",
+"scope": "in",
+"conf": "likely",
+"flag": ""
+},
+"n": 21
+},
+{
+"year": "2025",
+"stem": "What calcium-sensitive enzyme phosphorylates both synapsins and rabphilin? (Select one correct response)",
+"opts": [
+[
+"a",
+"Adenylyl Cyclase"
+],
+[
+"b",
+"Calmodulin-dependent kinase (CAM Kinase)"
+],
+[
+"c",
+"Na/K ATPase"
+],
+[
+"d",
+"Myosin light chain kinase"
+],
+[
+"e",
+"Phosphodiesterase"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"b"
+],
+"why": "CaM kinase phosphorylates both synapsins and rabphilin.",
+"cite": "LC40 release slides; transcript 16",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 22
+},
+{
+"year": "2025",
+"stem": "Which of the following inhibit synaptic transmission at the nerve terminus by interacting with and inhibiting the actions of SNAREs? (Select all answers that are correct)",
+"opts": [
+[
+"a",
+"alpha Bungaro toxin"
+],
+[
+"b",
+"Botulinum toxins"
+],
+[
+"c",
+"Capsaicin"
+],
+[
+"d",
+"Strychnine"
+],
+[
+"e",
+"Tetanus toxin"
+]
+],
+"multi": true,
+"img": [],
+"rep": [
+"2024"
+],
+"ctx": null,
+"a": {
+"ans": [
+"b",
+"e"
+],
+"why": "Botulinum toxins and tetanus toxin cleave SNARE proteins (synaptobrevin / SNAP-25 / syntaxin). α-Bungarotoxin blocks nAChR, strychnine blocks GlyR, capsaicin hits TRPV1.",
+"cite": "LC40 (tetanus vs botulinum); transcript 16",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 23
+},
+{
+"year": "2025",
+"stem": "Endogenous cannabinoids can interact with a presynaptic receptor to activate GIRK. What is the effect of GIRK activation on the presynaptic cell? (Select all answers that are correct)",
+"opts": [
+[
+"a",
+"Direct inhibition of Cav channels"
+],
+[
+"b",
+"Enhanced neurotransmitter release"
+],
+[
+"c",
+"Hyperpolarization"
+],
+[
+"d",
+"Reduced synthesis of neurotransmitters"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"c"
+],
+"why": "GIRK is a K⁺ channel: opening it hyperpolarizes the terminal. Direct Cav inhibition is a separate CB1/Gβγ effect, not GIRK.",
+"cite": "LC40 CB1 slide: GIRK ↑, Cav ↓",
+"scope": "in",
+"conf": "likely",
+"flag": ""
+},
+"n": 24
+},
+{
+"year": "2025",
+"stem": "You suffer a mild sunburn and to cool your skin you apply a cream containing eucalyptol and menthol. With this treatment, which receptor type or channel type is being targeted? (Select one correct response)",
+"opts": [
+[
+"a",
+"ENaC (Epithelial Na+ Channel)"
+],
+[
+"b",
+"ASIC (Acid-sensitive Ion Channel)"
+],
+[
+"c",
+"TRP (Transient Receptor Potential)"
+],
+[
+"d",
+"Piezo channels"
+],
+[
+"e",
+"HCN4 (Non-stable potential membrane channel)"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2024"
+],
+"ctx": null,
+"a": {
+"ans": [
+"c"
+],
+"why": "Menthol and eucalyptol activate TRPM8 (cold sensor), a TRP channel.",
+"cite": "Transcript 18 (menthol → TRPM8)",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 25
+},
+{
+"year": "2025",
+"stem": "A Pacinian corpuscle is the sensor at the terminus of a neuron in the plantar digital nerve, which is a branch of the sciatic nerve near the left rear hoof of a horse. This segment of the sciatic nerve enters the spine at L7 (Lumbar 7). Use this information as you answer questions 40 through 44. Which of the following proteins is expressed in the Pacinian corpuscle that allows it to respond to a change in pressure? (Select one correct response)",
+"opts": [
+[
+"a",
+"ASICs (Acid sensitive ion channel)"
+],
+[
+"b",
+"ENaC (Epithelial sodium channel)"
+],
+[
+"c",
+"Nav1.3"
+],
+[
+"d",
+"Piezo2"
+],
+[
+"e",
+"SGK (Serum and glucocorticoid kinase)"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2024"
+],
+"ctx": "A Pacinian corpuscle is the sensor at the terminus of a neuron in the plantar digital nerve (branch of the sciatic nerve) near the left rear hoof of a horse. The sciatic segment enters the spine at L7.",
+"a": {
+"ans": [
+"d"
+],
+"why": "Piezo2 senses pressure in Pacinian corpuscles and touch. Piezo1 is vessels/baroreceptors.",
+"cite": "Transcript 18; LC41 sensory slides",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 26
+},
+{
+"year": "2025",
+"stem": "The Pacinian corpuscle is the sensory portion of a cell that extends to the medulla. Where is the soma of this cell located? (Select one correct response)",
+"opts": [
+[
+"a",
+"Distal plantar digital nerve"
+],
+[
+"b",
+"Dorsal horn at L7"
+],
+[
+"c",
+"Dorsal root ganglion at L7"
+],
+[
+"d",
+"Left lateral medulla"
+],
+[
+"e",
+"Thalamus"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": "A Pacinian corpuscle is the sensor at the terminus of a neuron in the plantar digital nerve (branch of the sciatic nerve) near the left rear hoof of a horse. The sciatic segment enters the spine at L7.",
+"a": {
+"ans": [
+"c"
+],
+"why": "The soma of a sensory neuron sits in the dorsal root ganglion at the level where the nerve enters (L7).",
+"cite": "Transcript 18",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 27
+},
+{
+"year": "2025",
+"stem": "Which of the following are glial cells that typically are associated the somatic sensory cell described above? (i.e., the sensory segment of the sciatic nerve; Select two correct responses)",
+"opts": [
+[
+"a",
+"Ependymal Cells"
+],
+[
+"b",
+"Myenteric plexus"
+],
+[
+"c",
+"Saltatory Conduction"
+],
+[
+"d",
+"Satellite Cells"
+],
+[
+"e",
+"Schwann Cells"
+]
+],
+"multi": true,
+"img": [],
+"rep": [],
+"ctx": "A Pacinian corpuscle is the sensor at the terminus of a neuron in the plantar digital nerve (branch of the sciatic nerve) near the left rear hoof of a horse. The sciatic segment enters the spine at L7.",
+"a": {
+"ans": [
+"d",
+"e"
+],
+"why": "Peripheral glia: satellite cells (around DRG somas) and Schwann cells (myelinate axons). Ependymal cells are CNS.",
+"cite": "LC34 S7–8",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 28
+},
+{
+"year": "2025",
+"stem": "The sensory nerve cell extends to the medulla. Will this somatic pressure-sensing cell extend cranially from L7 on the left (ipsilateral) or right (contralateral) aspect of the spinal cord? (Select one correct response)",
+"opts": [
+[
+"a",
+"Left aspect of spinal cord (ipsilateral)"
+],
+[
+"b",
+"Right aspect of spinal cord (contralateral)"
+],
+[
+"c",
+"Not enough information to determine"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": "A Pacinian corpuscle is the sensor at the terminus of a neuron in the plantar digital nerve (branch of the sciatic nerve) near the left rear hoof of a horse. The sciatic segment enters the spine at L7.",
+"a": {
+"ans": [
+"a"
+],
+"why": "Touch fibers ascend IPSILATERALLY (same side) to the medulla, then cross.",
+"cite": "Transcript 18",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 29
+},
+{
+"year": "2025",
+"stem": "In this horse, the distance from the Pacinian corpuscle to the first synapse is about ten feet or three meters. About how long will it take for an action potential to travel from the Pacinian corpuscle to the first synapse? (Select one correct response)",
+"opts": [
+[
+"a",
+"~500 ms (e.g., C fiber; 2-20 m/s)"
+],
+[
+"b",
+"~150 ms (e.g., A fiber; 6-36 m/s)"
+],
+[
+"c",
+"~60 ms (e.g., Aβ fiber; 36-72 m/s)"
+],
+[
+"d",
+"~25 ms (e.g., Ia fiber; 72-120 m/s)"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": "A Pacinian corpuscle is the sensor at the terminus of a neuron in the plantar digital nerve (branch of the sciatic nerve) near the left rear hoof of a horse. The sciatic segment enters the spine at L7.",
+"a": {
+"ans": [
+"c"
+],
+"why": "Time = distance ÷ velocity. Touch is Aβ, 36–72 m/s: 3 m ÷ 50 m/s ≈ 60 ms.",
+"cite": "Transcript 18 (Aβ 36–72 m/s)",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 30
+},
+{
+"year": "2025",
+"stem": "In the sensory pathway that results in conscious perception, what is the primary neurotransmitter that is released at the first synapse in the pathway? (Select one correct response)",
+"opts": [
+[
+"a",
+"Acetylcholine"
+],
+[
+"b",
+"Adenosine"
+],
+[
+"c",
+"GABA"
+],
+[
+"d",
+"Glutamate"
+],
+[
+"e",
+"Hydroxytryptamine (serotonin)"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"d"
+],
+"why": "Glutamate is the first-synapse transmitter (touch: medulla; pain: dorsal horn).",
+"cite": "Transcript 18",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 31
+},
+{
+"year": "2025",
+"stem": "The first cell in the sensory pathway leading to conscious perception releases its primary neurotransmitter. What is the effect of this neurotransmitter on the post-synaptic cell? (Select one correct response)",
+"opts": [
+[
+"a",
+"Activate Ca2+ channels to move the membrane potential toward +60 mV"
+],
+[
+"b",
+"Activate Cl- channels to stabilize membrane potential near the resting potential"
+],
+[
+"c",
+"Activate G-protein coupled receptor linked to Gs, which would increase cAMP"
+],
+[
+"d",
+"Activate Nav channels to move the membrane toward +60 mV"
+],
+[
+"e",
+"Activate receptor / non-selective cation channels to move the membrane potential toward 0 mV"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2024"
+],
+"ctx": null,
+"a": {
+"ans": [
+"e"
+],
+"why": "Glutamate opens non-selective cation channels, pushing toward 0 mV (not +60: no single ion sets it).",
+"cite": "LC35 S15 / 2024 final wording",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 32
+},
+{
+"year": "2025",
+"stem": "Of the four somatic touch receptors, which is the most rapidly adapting and has the highest frequency response of over 100 Hz? (hint: action potentials occur when there is a change in the rate of applying the stimulus; Select one correct response)",
+"opts": [
+[
+"a",
+"Meissner corpuscle"
+],
+[
+"b",
+"Merkel cells"
+],
+[
+"c",
+"Pacinian corpuscle"
+],
+[
+"d",
+"Ruffini endings"
+]
+],
+"multi": false,
+"img": [
+"2025_8",
+"2025_9"
+],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"c"
+],
+"why": "Pacinian corpuscles (RA2) respond to the rate of change of pressure, >100 Hz, fastest adapting.",
+"cite": "Transcript 18; sensory receptor figure",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 33
+},
+{
+"year": "2025",
+"stem": "Which of the following neurotransmitter uptake mechanisms uses the Na+ electrochemical gradient as an energy source for neurotransmitter transport? (Select ALL correct responses)",
+"opts": [
+[
+"a",
+"EAAT1 for glutamate (Class 3; SLC1A3)"
+],
+[
+"b",
+"GAT-1 for GABA (Class 2; SLC6A1)"
+],
+[
+"c",
+"GlyT1 for glycine (Class 3; SLC6A9)"
+],
+[
+"d",
+"GlyT2 for glycine (Class 3; SLC6A5)"
+],
+[
+"e",
+"Monoamine transporter (Class 1; SLC6A4)"
+]
+],
+"multi": true,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"a",
+"b",
+"c",
+"d",
+"e"
+],
+"why": "EAATs, GATs, GlyTs and the monoamine transporters are all SLC1/SLC6 family Na⁺-gradient symporters.",
+"cite": "LC38 transporter table; transcript 17",
+"scope": "in",
+"conf": "likely",
+"flag": "Schultz said you do not need to memorize SLC numbers. The question gives them in the stem."
+},
+"n": 34
+},
+{
+"year": "2025",
+"stem": "Shown to the left is a prototypical nerve cell, labeled ‘D’, that represents an alpha motor neuron with a myelinated axon that extends to the neuromuscular junction (d) where it innervates a muscle motor unit, labeled ‘E’. Also shown are axon termini from three presynaptic cells, labeled ‘A’, ‘B’, and ‘C’, with corresponding synapses labeled with lower case letters (a, b, c). Cells ‘A’ and ‘B’ can elicit excitatory post-synaptic potentials (EPSPs) and cell ‘C’ will elicit an inhibitory post-synaptic potential (IPSP). Use this image as a reference for questions 49-50. Which of the following is most likely to cause the muscle motor unit, E, to contract? (Select one correct response)",
+"opts": [
+[
+"a",
+"A rapid succession of three action potentials in the axon of cell A"
+],
+[
+"b",
+"A rapid succession of three action potentials in the axon of cell B"
+],
+[
+"c",
+"A rapid succession of three action potentials in the axon of cell C"
+],
+[
+"d",
+"A nearly simultaneous and rapid succession of three action potentials in the axons of both cell A and cell B"
+],
+[
+"e",
+"A nearly simultaneous and rapid succession of three action potentials in the axons of both cell B and cell C"
+]
+],
+"multi": false,
+"img": [
+"2025_10"
+],
+"rep": [
+"2024"
+],
+"ctx": null,
+"a": {
+"ans": [
+"d"
+],
+"why": "A and B are excitatory. Only near-simultaneous input from BOTH excitatory cells (spatial + temporal summation) reaches threshold; C is inhibitory.",
+"cite": "LC39 S8–11 (summation)",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 35
+},
+{
+"year": "2025",
+"stem": "In which of the presynaptic cell termini are you likely to observe Rab3a, calmodulin-dependent protein kinase (Cam kinase), V-SNAREs and T-SNAREs? (Select only one answer)",
+"opts": [
+[
+"a",
+"a"
+],
+[
+"b",
+"b"
+],
+[
+"c",
+"c"
+],
+[
+"d",
+"d"
+],
+[
+"e",
+"All of the above, a, b, c, and d"
+]
+],
+"multi": false,
+"img": [
+"2025_10"
+],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"e"
+],
+"why": "Every presynaptic terminal that releases transmitter has Rab3a, CaM kinase and SNAREs, including the inhibitory terminal c.",
+"cite": "LC40 release machinery; transcript 16",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 36
+},
+{
+"year": "2024",
+"stem": "Which of the following is a typical value for the Nernst potential for Na+ (ENa)? (Select one correct answer)",
+"opts": [
+[
+"a",
+"-90 mV"
+],
+[
+"b",
+"-60 mV"
+],
+[
+"c",
+"0 mV"
+],
+[
+"d",
+"60 mV"
+],
+[
+"e",
+"120 mV"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2025"
+],
+"ctx": null,
+"a": {
+"ans": [
+"d"
+],
+"why": "ENa is about +60 mV.",
+"cite": "LC35 S14 (slide: +68; other lectures +60)",
+"scope": "in",
+"conf": "",
+"flag": "The LC35 slide shows +68. Use +60 here; if the question gives numbers, use theirs."
+},
+"n": 1
+},
+{
+"year": "2024",
+"stem": "An excitable cell expressing extremely high numbers of NMDA receptors and AMPA receptors, but no other neurotransmitter receptors, is at a typical resting membrane potential and then is exposed to glutamate and glycine. Which of the following is the expected response to glutamate and glycine? (Select one correct and best answer)",
+"opts": [
+[
+"a",
+"Hyperpolarize toward -85 mV"
+],
+[
+"b",
+"Remain near resting membrane potential"
+],
+[
+"c",
+"Depolarize toward -50 mV"
+],
+[
+"d",
+"Depolarize toward +0 mV"
+],
+[
+"e",
+"Depolarize toward +40 mV"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2025"
+],
+"ctx": null,
+"a": {
+"ans": [
+"d"
+],
+"why": "Glutamate + glycine open NMDA and AMPA: non-selective cation channels → toward 0 mV (not +40).",
+"cite": "LC35 S15; LC36 (NMDA needs glycine)",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 2
+},
+{
+"year": "2024",
+"stem": "An upper motor neuron extends from the motor cortex to the ventral horn, where it synapses with a lower alpha motor neuron. What type of cell-to-cell signaling best describes this synapse? (Select one correct answer)",
+"opts": [
+[
+"a",
+"Autocrine"
+],
+[
+"b",
+"Endocrine"
+],
+[
+"c",
+"Lactocrine"
+],
+[
+"d",
+"Lumicrine"
+],
+[
+"e",
+"Paracrine"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"e"
+],
+"why": "A synapse is local, between neighboring cells: paracrine.",
+"cite": "LC34 S2 (paracrine / autocrine)",
+"scope": "in",
+"conf": "likely",
+"flag": ""
+},
+"n": 3
+},
+{
+"year": "2024",
+"stem": "At which of the following locations is cholinesterase likely to be present? (Select three correct answers)",
+"opts": [
+[
+"a",
+"Sensory nerve terminus in dorsal horn"
+],
+[
+"b",
+"Neuromuscular junction"
+],
+[
+"c",
+"Parasympathetic and sympathetic ganglia"
+],
+[
+"d",
+"Parasympathetic post-ganglionic nerve terminus (at end organ)"
+],
+[
+"e",
+"Sympathetic post-ganglionic nerve terminus (at end organ)"
+]
+],
+"multi": true,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"b",
+"c",
+"d"
+],
+"why": "Cholinesterase is at the NMJ, in autonomic ganglia and at the parasympathetic postganglionic terminal (ACh). Sympathetic postganglionic uses norepinephrine; dorsal-horn sensory terminals use glutamate.",
+"cite": "LC34 S6 (autonomic transmitters)",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 4
+},
+{
+"year": "2024",
+"stem": "At which of the following locations are G-protein coupled receptors (GPCR) likely to be the primary receptors? (Select two correct answers)",
+"opts": [
+[
+"a",
+"Post-synaptic cell at sensory nerve terminus in dorsal horn"
+],
+[
+"b",
+"Post-synaptic cell at neuromuscular junction"
+],
+[
+"c",
+"Post-synaptic cells in parasympathetic and sympathetic ganglia"
+],
+[
+"d",
+"Parasympathetic post-ganglionic synapse at end organ"
+],
+[
+"e",
+"Sympathetic post-ganglionic synapse at end organ"
+]
+],
+"multi": true,
+"img": [],
+"rep": [
+"2025"
+],
+"ctx": null,
+"a": {
+"ans": [
+"d",
+"e"
+],
+"why": "End organs use GPCRs: muscarinic (parasympathetic) and adrenergic (sympathetic). Ganglia and NMJ use nAChR (ionotropic).",
+"cite": "LC34 S6",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 5
+},
+{
+"year": "2024",
+"stem": "Which of the following cell types are associated with myelination, which enhances action potential conduction velocity? (Select two correct answers)",
+"opts": [
+[
+"a",
+"Astrocytes"
+],
+[
+"b",
+"Oligodendrocytes"
+],
+[
+"c",
+"Microglia"
+],
+[
+"d",
+"Satellite cells"
+],
+[
+"e",
+"Schwann cells"
+]
+],
+"multi": true,
+"img": [],
+"rep": [
+"2025"
+],
+"ctx": null,
+"a": {
+"ans": [
+"b",
+"e"
+],
+"why": "Oligodendrocytes myelinate in the CNS; Schwann cells in the PNS.",
+"cite": "LC34 S7–8",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 6
+},
+{
+"year": "2024",
+"stem": "Visceral afferent pathways from aortic baroreceptors and carotid sinus baroreceptors are part of a reflex arc that can lead to sympathetic or parasympathetic modulation of heart rate. What protein plays a primary role in sensing blood pressure in the baroreceptors? (Select one correct answer)",
+"opts": [
+[
+"a",
+"Collybistin"
+],
+[
+"b",
+"Gephyrin"
+],
+[
+"c",
+"Nav1.5"
+],
+[
+"d",
+"Neurexin"
+],
+[
+"e",
+"Piezo 1"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2025"
+],
+"ctx": null,
+"a": {
+"ans": [
+"e"
+],
+"why": "Piezo1 = baroreceptors / vessels / heart.",
+"cite": "Transcript 18; LC41",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 7
+},
+{
+"year": "2024",
+"stem": "Which of the following characteristics is true for all of the following receptors: nicotinic acetylcholine receptors, serotonin HT3 receptors, GABAa receptors and glycine receptors? (Select one correct answer)",
+"opts": [
+[
+"a",
+"Activated by amino acid neurotransmitters"
+],
+[
+"b",
+"Activation causes excitatory post-synaptic potential (EPSP)"
+],
+[
+"c",
+"ATP-dependent gating"
+],
+[
+"d",
+"Cation selective conductance"
+],
+[
+"e",
+"Heteropentameric structure with M2 from each subunit lining the pore"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"e"
+],
+"why": "All four are PENTAMERS: 5 subunits, M2 of each subunit lining the pore. They differ in ion selectivity (nAChR/5-HT3 cation, GABA-A/GlyR anion).",
+"cite": "LC35–36 pentamer slides (S# not pulled)",
+"scope": "in",
+"conf": "likely",
+"flag": ""
+},
+"n": 8
+},
+{
+"year": "2024",
+"stem": "When activated, which of the following is an ionotropic receptor type that would cause membrane potential to depolarize toward threshold potential? (Select one correct answer)",
+"opts": [
+[
+"a",
+"Beta adrenergic receptors"
+],
+[
+"b",
+"GABAa receptors"
+],
+[
+"c",
+"Glutamate receptors (NMDA, AMPA)"
+],
+[
+"d",
+"Glycine receptors"
+],
+[
+"e",
+"Muscarinic acetylcholine receptors (mAchR)"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"c"
+],
+"why": "Glutamate receptors are cation channels that depolarize. GABA-A/GlyR are Cl⁻, β-adrenergic and mAChR are metabotropic.",
+"cite": "LC36",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 9
+},
+{
+"year": "2024",
+"stem": "In which region of an ionotropic neurotransmitter receptor is ligand binding most likely to occur? (Select one correct answer)",
+"opts": [
+[
+"a",
+"Extracellular region"
+],
+[
+"b",
+"Intracellular region"
+],
+[
+"c",
+"Transmembrane or intramembrane region"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"a"
+],
+"why": "Ionotropic receptors bind ligand in the large extracellular domain.",
+"cite": "LC35–36 (S# not pulled)",
+"scope": "in",
+"conf": "likely",
+"flag": ""
+},
+"n": 10
+},
+{
+"year": "2024",
+"stem": "Which of the following is a nicotinic acetylcholine receptor agonist that is also characterized as a paradoxical antagonist because, when administered IV, it causes a flaccid paralysis? (Select one correct answer)",
+"opts": [
+[
+"a",
+"Carbamylcholine"
+],
+[
+"b",
+"Curare"
+],
+[
+"c",
+"Ketamine"
+],
+[
+"d",
+"Organophosphate or carbamate"
+],
+[
+"e",
+"Succinylcholine"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2025"
+],
+"ctx": null,
+"a": {
+"ans": [
+"e"
+],
+"why": "Succinylcholine is a nAChR agonist that causes persistent depolarization → flaccid paralysis (\"paradoxical antagonist\"). Curare is a true antagonist.",
+"cite": "LC36",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 11
+},
+{
+"year": "2024",
+"stem": "Which of the following would be in the same synapse neighborhood as cholinesterase, agrin and MuSK? (Select one correct answer)",
+"opts": [
+[
+"a",
+"Collybistin, gephyrin, neuroligin"
+],
+[
+"b",
+"Dystroglycan, nicotinic acetylcholine receptors and rapsyn"
+],
+[
+"c",
+"GlyT1, EAAT1, GAT1, SNAT2"
+],
+[
+"d",
+"NMDA receptors, CB1 receptors, TRPV1"
+],
+[
+"e",
+"NMDA receptors, neuroligin, stargazin"
+]
+],
+"multi": false,
+"img": [
+"2024_2"
+],
+"rep": [
+"2025"
+],
+"ctx": null,
+"a": {
+"ans": [
+"b"
+],
+"why": "NMJ neighborhood: agrin → LRP4/MuSK → rapsyn → nAChR → dystroglycan; cholinesterase sits in the basal lamina.",
+"cite": "LC38 neighborhoods (S# not pulled)",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 12
+},
+{
+"year": "2024",
+"stem": "If nicotinic acetylcholine receptors were the only channels in a cell membrane and all these receptors were fully activated, what would be the approximate membrane potential? (Select one correct answer)",
+"opts": [
+[
+"a",
+"-90 mV"
+],
+[
+"b",
+"-75  mV"
+],
+[
+"c",
+"0 mV"
+],
+[
+"d",
+"60 mV"
+],
+[
+"e",
+"120 mV"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"c"
+],
+"why": "A non-selective cation channel alone drives the membrane to ~0 mV.",
+"cite": "LC35 S15 (−17 mV with baseline channels)",
+"scope": "in",
+"conf": "",
+"flag": "The LC35 slide shows ≈ −17 mV because baseline K⁺/Cl⁻ channels still open. When the question says \"the only channels\", answer 0 mV."
+},
+"n": 13
+},
+{
+"year": "2024",
+"stem": "Which of the following are agonists at GABAa receptors that are used clinically as anesthetics, anxiolytics and for the reduction of seizure activity? (Select three correct answers)",
+"opts": [
+[
+"a",
+"Barbiturates (e.g., phenobarbital, pentobarbital)"
+],
+[
+"b",
+"Benzodiazepines (e.g., valium)"
+],
+[
+"c",
+"Collybistin"
+],
+[
+"d",
+"Gabazine"
+],
+[
+"e",
+"Volatile anesthetics (e.g., enflurane)"
+]
+],
+"multi": true,
+"img": [
+"2024_3"
+],
+"rep": [
+"2025"
+],
+"ctx": null,
+"a": {
+"ans": [
+"a",
+"b",
+"e"
+],
+"why": "Barbiturates, benzodiazepines and volatile anesthetics potentiate GABA-A. Gabazine is an antagonist; collybistin is a scaffold.",
+"cite": "LC36 GABA-A pharmacology",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 14
+},
+{
+"year": "2024",
+"stem": "Which receptor type has three agonist binding sites and the steepest concentration response relationship?  (Hill coefficient ~2.5; Select one correct answer)",
+"opts": [
+[
+"a",
+"Beta adrenergic receptors"
+],
+[
+"b",
+"GABAa receptors"
+],
+[
+"c",
+"Glycine receptors"
+],
+[
+"d",
+"Muscarinic acetylcholine receptors (mAchR)"
+],
+[
+"e",
+"Nicotinic acetylcholine receptors (nAchR)"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"c"
+],
+"why": "Glycine receptor: Hill coefficient ≈ 2.5 (three agonist sites, steep curve).",
+"cite": "LC36 S9–10 (S# to confirm)",
+"scope": "in",
+"conf": "likely",
+"flag": "nAChR has two agonist sites; GlyR is the Hill ~2.5 receptor in my notes. Confirm the slide."
+},
+"n": 15
+},
+{
+"year": "2024",
+"stem": "Which receptor type is mutated to cause startle disease in Irish Wolfhounds, stiff baby syndrome in humans and is the target of a commercial rodent poison ?  (Select one correct answer)",
+"opts": [
+[
+"a",
+"Beta adrenergic receptors"
+],
+[
+"b",
+"GABAa receptors"
+],
+[
+"c",
+"Glutamate receptors (NMDA, AMPA)"
+],
+[
+"d",
+"Glycine receptors"
+],
+[
+"e",
+"Nicotinic acetylcholine receptors (nAchR)"
+]
+],
+"multi": false,
+"img": [
+"2024_4",
+"2024_5",
+"2024_6"
+],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"d"
+],
+"why": "Glycine receptor: Irish Wolfhound startle disease, human stiff baby syndrome, strychnine (rodent poison) blocks it.",
+"cite": "LC36 (strychnine, startle disease)",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 16
+},
+{
+"year": "2024",
+"stem": "Glial cells near GABA synapses can take up GABA via a GABA transporter (GAT3) and then convert GABA first to glutamate and then to a non-neurotransmitter amino acid that can be released by the glial cell and taken up by the presynaptic nerve cell. What amino acid is returned to the presynaptic cell?  (Select one correct answer)",
+"opts": [
+[
+"a",
+"Glutamate"
+],
+[
+"b",
+"Glutamine"
+],
+[
+"c",
+"Glycine"
+],
+[
+"d",
+"Tryptophan"
+],
+[
+"e",
+"Tyrosine"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"b"
+],
+"why": "Glia convert GABA → glutamate → glutamine, which returns to the presynaptic neuron.",
+"cite": "LC38 glia/transporter slide",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 17
+},
+{
+"year": "2024",
+"stem": "If glycine receptors (or GABAa receptors) were the only channels in a cell membrane and all these receptors were fully activated, what would be the approximate membrane potential? (Select one correct answer)",
+"opts": [
+[
+"a",
+"-90 mV"
+],
+[
+"b",
+"-75  mV"
+],
+[
+"c",
+"0 mV"
+],
+[
+"d",
+"60 mV"
+],
+[
+"e",
+"120 mV"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2025"
+],
+"ctx": null,
+"a": {
+"ans": [
+"b"
+],
+"why": "Cl⁻ channels only: about −75 mV (slide: GlyR alone −74).",
+"cite": "LC36 S8",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 18
+},
+{
+"year": "2024",
+"stem": "When one compares the alpha subunits of voltage-sensitive Na+ channels (Nav) and voltage sensitive K+ channels (Kv), which of the following statements are true?  (Select All correct answers)",
+"opts": [
+[
+"a",
+"A Nav alpha subunit is about four times as big as a Kv alpha subunit"
+],
+[
+"b",
+"Both have an inactivation mechanism"
+],
+[
+"c",
+"‘P-loops’ form the ion channel"
+],
+[
+"d",
+"TM4 is a voltage sensor"
+]
+],
+"multi": true,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"a",
+"b",
+"c",
+"d"
+],
+"why": "Nav α = 4 repeats (≈ 4× a Kv α); both inactivate; P-loops form the pore; S4 (TM4) is the voltage sensor.",
+"cite": "LC37 (Nav/Kv structure)",
+"scope": "in",
+"conf": "likely",
+"flag": ""
+},
+"n": 19
+},
+{
+"year": "2024",
+"stem": "Which of the following could be used to block the propagation of an action potential in an axon? (Select one correct answer)",
+"opts": [
+[
+"a",
+"alpha bungarotoxin and succinylcholine (nAchR block)"
+],
+[
+"b",
+"Dihydropyridines and gabapentin (Cav block)"
+],
+[
+"c",
+"Granisetron and dolasetron (HT3R block)"
+],
+[
+"d",
+"Lidocaine and tetrodotoxin (Nav block)"
+],
+[
+"e",
+"Tetra ethyl ammonium (TEA) and apamin and dendrotoxin (Kv block)"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"d"
+],
+"why": "Lidocaine and TTX block Nav, stopping conduction. Block of other classes does not stop axonal propagation.",
+"cite": "LC37 (Nav block, TTX ~3 nM, lidocaine)",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 20
+},
+{
+"year": "2024",
+"stem": "Which Nav type  is expressed almost exclusively in cardiac myocytes, is responsible for the upstroke in the cardiac myocyte action potential and is not sensitive to tetrodotoxin (TTX)?  (Select one correct answer)",
+"opts": [
+[
+"a",
+"Nav1.3"
+],
+[
+"b",
+"Nav1.4"
+],
+[
+"c",
+"Nav1.5"
+],
+[
+"d",
+"Nav1.7"
+],
+[
+"e",
+"Nav1.8"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"c"
+],
+"why": "Nav1.5: cardiac, TTX-insensitive.",
+"cite": "LC37 S… Nav family",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 21
+},
+{
+"year": "2024",
+"stem": "Which Nav type is described as ‘embryonic’ and ‘upregulated after axotomy’? This channel type deinactivates rapidly, which accounts for local hypersensitivity following injury and can contribute to pathological pain.  (Select one correct answer)",
+"opts": [
+[
+"a",
+"Nav1.3"
+],
+[
+"b",
+"Nav1.4"
+],
+[
+"c",
+"Nav1.5"
+],
+[
+"d",
+"Nav1.7"
+],
+[
+"e",
+"Nav1.8"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2025"
+],
+"ctx": null,
+"a": {
+"ans": [
+"a"
+],
+"why": "Nav1.3: embryonic channel back up after injury; fast recovery from inactivation → local hypersensitivity/pain.",
+"cite": "LC41 S12–13",
+"scope": "in",
+"conf": "",
+"flag": "The LC41 slide says \"upregulated after injury, fast recovery\". The word \"embryonic\" is the exam’s."
+},
+"n": 22
+},
+{
+"year": "2024",
+"stem": "Which of the following K+ channel types are associated with cardiac arrythmias that are either genetically linked or induced by off-target drug effects? (Select two correct answers)",
+"opts": [
+[
+"a",
+"Kv1 (KCNAx, Shaker)"
+],
+[
+"b",
+"Kv7 (KCNQ, KvLQT)"
+],
+[
+"c",
+"Kv11 (KCNH2, erg)"
+],
+[
+"d",
+"Slo (KCNMA, BK)"
+],
+[
+"e",
+"SK1 (KCNN1, KCa2.1)"
+]
+],
+"multi": true,
+"img": [
+"2024_8"
+],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"b",
+"c"
+],
+"why": "Kv7 (KCNQ/KvLQT) and Kv11 (hERG) → long-QT arrhythmias.",
+"cite": "LC37 Kv slides; transcript 14",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 23
+},
+{
+"year": "2024",
+"stem": "In the diagram to the right, at which location would botulinum toxin (Botox) have the greatest effect?  (Select one correct answer)",
+"opts": [
+[
+"a",
+"Stretch receptor on intrafusal fibers"
+],
+[
+"b",
+"Dorsal root ganglion"
+],
+[
+"c",
+"Spinal synapse of a mechanosensory nerve"
+],
+[
+"d",
+"Nodes of Ranvier in either the afferent or efferent arm of the reflex arc"
+],
+[
+"e",
+"Synapse of motor neuron with muscle (NMJ)"
+]
+],
+"multi": false,
+"img": [
+"2024_10"
+],
+"rep": [
+"2025"
+],
+"ctx": null,
+"a": {
+"ans": [
+"e"
+],
+"why": "Botulinum toxin cleaves SNAREs at the NMJ (motor terminal).",
+"cite": "LC40; reflex diagram",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 24
+},
+{
+"year": "2024",
+"stem": "In the same diagram, at which location would lidocaine or tetrodotoxin have the greatest effect?  (Select one correct answer)",
+"opts": [
+[
+"a",
+"Stretch receptor on intrafusal fibers"
+],
+[
+"b",
+"Dorsal root ganglion"
+],
+[
+"c",
+"Spinal synapse of a mechanosensory nerve"
+],
+[
+"d",
+"Nodes of Ranvier in either the afferent or efferent arm of the reflex arc"
+],
+[
+"e",
+"Synapse of motor neuron with muscle (NMJ)"
+]
+],
+"multi": false,
+"img": [
+"2024_10"
+],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"d"
+],
+"why": "Lidocaine and TTX block Nav channels, clustered at the nodes of Ranvier.",
+"cite": "LC37 / LC39",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 25
+},
+{
+"year": "2024",
+"stem": "Nerve cells at rest are exposed to tetra ethyl ammonium (TEA), a weak potassium channel blocker. What would be the effect on membrane potential?  (Select one correct answer)",
+"opts": [
+[
+"a",
+"Depolarize"
+],
+[
+"b",
+"No substantial effect (i.e., <2 mV)"
+],
+[
+"c",
+"Hyperpolarize"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"b"
+],
+"why": "Kv channels are closed at rest and TEA is weak, so little change (<2 mV).",
+"cite": "LC37 (TEA blocks Kv); LC39",
+"scope": "in",
+"conf": "likely",
+"flag": ""
+},
+"n": 26
+},
+{
+"year": "2024",
+"stem": "A nerve cell is kept in a bath that contains a cocktail of potassium channel blockers including apamin, dendrotoxin, charybdotoxin and TEA. The cell is stimulated to generate and propagate an action potential. What impact will the K+ channel blockers have on the absolute refractory period for this cell? (Select one correct answer)",
+"opts": [
+[
+"a",
+"Increase the duration of the absolute refractory period"
+],
+[
+"b",
+"No effect on the duration of the absolute refractory period"
+],
+[
+"c",
+"Decrease the duration of the absolute refractory period"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2025"
+],
+"ctx": null,
+"a": {
+"ans": [
+"b"
+],
+"why": "Absolute refractory period is set by Nav (activated/inactivated), not Kv. K⁺ blockers change the relative period and AP width.",
+"cite": "LC39 refractory slide",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 27
+},
+{
+"year": "2024",
+"stem": "Which channel type is inactivated very rapidly by a hinged lid mechanism? (Select one correct answer)",
+"opts": [
+[
+"a",
+"Cav channels"
+],
+[
+"b",
+"Kv channels"
+],
+[
+"c",
+"Nav channels"
+],
+[
+"d",
+"Piezo 2 channels"
+],
+[
+"e",
+"TRPV1 channels"
+]
+],
+"multi": false,
+"img": [
+"2024_9"
+],
+"rep": [
+"2025"
+],
+"ctx": null,
+"a": {
+"ans": [
+"c"
+],
+"why": "Nav channels inactivate by the hinged lid (between repeats III and IV).",
+"cite": "LC37 S… hinged lid",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 28
+},
+{
+"year": "2024",
+"stem": "Shown is a prototypical action potential with five labeled locations. The action potential was initiated by exposure to glutamate. Which point is best described by the GHK equation with PK=1, PNa=0.03, PCl=0.1 and all other permeabilities = 0?",
+"opts": [
+[
+"a",
+"A"
+],
+[
+"b",
+"B"
+],
+[
+"c",
+"C"
+],
+[
+"d",
+"D"
+],
+[
+"e",
+"E"
+]
+],
+"multi": false,
+"img": [
+"2024_11"
+],
+"rep": [
+"2025"
+],
+"ctx": null,
+"a": {
+"ans": [
+"a"
+],
+"why": "Only resting leak permeabilities → resting baseline, point A.",
+"cite": "LC35 S14–15; LC39 AP graph",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 29
+},
+{
+"year": "2024",
+"stem": "On the right is a continuous record of membrane potential in a skeletal muscle cell right next to an axon terminus (at the NMJ). Each small peak is the depolarization from the release of one vesicle. The three boxes enclose peaks that build on one another. Is this spatial or temporal summation?",
+"opts": [
+[
+"a",
+"Spatial summation"
+],
+[
+"b",
+"Temporal summation"
+]
+],
+"multi": false,
+"img": [
+"2024_12"
+],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"b"
+],
+"why": "The peaks build up in time at one site: temporal summation.",
+"cite": "LC39 S8–11",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 30
+},
+{
+"year": "2024",
+"stem": "On the right is a prototypical nerve similar to those shown in class. Portions of the nerve are labeled. Which portion of the cell exhibits the lowest density of voltage-sensitive sodium channels (Nav)? (Select one correct answer)",
+"opts": [
+[
+"a",
+"Dendrites"
+],
+[
+"b",
+"Soma"
+],
+[
+"c",
+"Axon hillock"
+],
+[
+"d",
+"Axon"
+],
+[
+"e",
+"Axon terminus"
+]
+],
+"multi": false,
+"img": [
+"2024_13"
+],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"a"
+],
+"why": "Dendrites: lowest Nav density (passive, integrating). Highest Nav: axon hillock and nodes.",
+"cite": "LC34 S13–14; LC39 (hillock = highest Nav)",
+"scope": "in",
+"conf": "unsure",
+"flag": "Soma/axon terminus are also low. The slide lists dendrites and soma as sensor/integration regions; hillock is highest. Confirm with the transcript."
+},
+"n": 31
+},
+{
+"year": "2024",
+"stem": "Which human body surface has the smallest receptive fields for tactile (somatic touch) sensation and therefore the greatest spatial resolution? (Select one correct answer)",
+"opts": [
+[
+"a",
+"Back"
+],
+[
+"b",
+"Neck"
+],
+[
+"c",
+"Abdomen"
+],
+[
+"d",
+"Forearm"
+],
+[
+"e",
+"Fingertip pads"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"e"
+],
+"why": "Fingertip pads: smallest receptive fields, best spatial resolution (largest cortical area).",
+"cite": "Transcript 18 (homunculus; fingertip)",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 32
+},
+{
+"year": "2024",
+"stem": "An unusual nerve cell is transfected to express all of the following ionotropic receptors with each expressed at relatively low density: nicotinic acetylcholine receptors (nAchR), serotonin type 3 receptors (5-HT3R), glutamate receptors (e.g., NMDAR), glycine receptors (GlyR) and GABA receptors (GABAaR). The cell body (soma) is transiently exposed to neurotransmitters and the axon is monitored to determine if an action potential occurs. You observe that the cell does not generate or propagate an action potential when exposed to only one or to any combination of two neurotransmitters, but an action potential occurs with one combination of three neurotransmitters. Which three neurotransmitters are required in combination to stimulate an action potential in this cell? (Select one correct answer)",
+"opts": [
+[
+"a",
+"Acetylcholine, Serotonin & GABA"
+],
+[
+"b",
+"Acetylcholine, Glycine & Glutamate"
+],
+[
+"c",
+"Serotonin, GABA & Glutamate"
+],
+[
+"d",
+"Acetylcholine, Serotonin & Glutamate"
+],
+[
+"e",
+"Serotonin, Glycine & Glutamate"
+]
+],
+"multi": false,
+"img": [],
+"rep": [],
+"ctx": null,
+"a": {
+"ans": [
+"d"
+],
+"why": "Only ACh + serotonin + glutamate (three cation channels, no inhibitory Cl⁻ channel) depolarize enough. Any option with glycine or GABA adds Cl⁻ stabilization.",
+"cite": "LC35 S15; LC36 S10–11",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 33
+},
+{
+"year": "2024",
+"stem": "Rapsyn and gephyrin are important for the aggregation or ‘clumping’ of nicotinic acetylcholine receptors (nAchR) and glycine receptors (GlyR), respectively. Which of the following proteins, which are associated with presynaptic nerve cells, provide signals that promote localization of nAchR and GlyR in the post-synaptic cell near the nerve terminal? (Select one correct answer)",
+"opts": [
+[
+"a",
+"Syntrophin & Collybistin"
+],
+[
+"b",
+"Actin & Microtubules"
+],
+[
+"c",
+"Utrophin & Profilin"
+],
+[
+"d",
+"Agrin & Neurexin"
+],
+[
+"e",
+"α Dystroglycan & β Dystroglycan"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2025"
+],
+"ctx": null,
+"a": {
+"ans": [
+"d"
+],
+"why": "Presynaptic agrin (NMJ) and neurexin (central synapses) signal the postsynaptic cell to cluster receptors.",
+"cite": "LC38 neighborhoods",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 34
+},
+{
+"year": "2024",
+"stem": "Your patient suffers severe trauma to the right half of the spinal cord at T6/T7 (right spinal hemisection at thoracic vertebrae 6 and 7). Which of the following statements is true? (Select one correct answer)",
+"opts": [
+[
+"a",
+"The patient will exhibit reduced sensation to somatic touch in the right hind limb and reduced sensation to temperature and pain in the left hind limb."
+],
+[
+"b",
+"The patient will exhibit reduced sensation to somatic touch in the left hind limb and reduced sensation to temperature and pain in the right hind limb."
+],
+[
+"c",
+"The patient will exhibit enhanced sensation to somatic touch in the right hind limb and enhanced sensation to temperature and pain in the left hind limb."
+],
+[
+"d",
+"The patient will exhibit enhanced sensation to somatic touch in the left hind limb and enhanced sensation to temperature and pain in the right hind limb."
+],
+[
+"e",
+"The patient will exhibit reduced sensation to somatic touch and reduced sensation to temperature and pain in both hind limbs."
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2025"
+],
+"ctx": null,
+"a": {
+"ans": [
+"a"
+],
+"why": "Touch ascends ipsilaterally and crosses at the medulla, so right hemisection → touch lost on the RIGHT. Pain/temperature cross in the cord → lost on the LEFT.",
+"cite": "Transcript 18; LC41",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 35
+},
+{
+"year": "2024",
+"stem": "Chili peppers (capsaicin) are used both in chemesthesis (to enhance flavor sensation) and as a topical rub (e.g., Icy-Hot). Which receptor type or channel type is targeted by capsaicin? (Select one correct answer)",
+"opts": [
+[
+"a",
+"Cav3.1 (transient Cav channels)"
+],
+[
+"b",
+"ENaC (Epithelial Na+ Channel)"
+],
+[
+"c",
+"HCN4 (Non-stable potential membrane channel)"
+],
+[
+"d",
+"Piezo 2 channels"
+],
+[
+"e",
+"TRP (Transient Receptor Potential)"
+]
+],
+"multi": false,
+"img": [],
+"rep": [
+"2025"
+],
+"ctx": null,
+"a": {
+"ans": [
+"e"
+],
+"why": "Capsaicin activates TRPV1.",
+"cite": "Transcript 18",
+"scope": "in",
+"conf": "",
+"flag": ""
+},
+"n": 36
+}
+]
